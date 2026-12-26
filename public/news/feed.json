@@ -1,16 +1,76 @@
 {
-  "fetchedAt": 1798256773729,
+  "fetchedAt": 1798281803342,
   "categories": {
     "national": {
       "stories": [
         {
-          "id": "https://www.usatoday.com/story/news/politics/2026/12/25/mayor-zohran-mamdani-christmas-mass-service/93377383007/",
-          "title": "'Merry Christmas, New York': Mayor Mamdani joins midnight mass service",
-          "url": "https://www.usatoday.com/story/news/politics/2026/12/25/mayor-zohran-mamdani-christmas-mass-service/93377383007/",
-          "source": "USA Today",
-          "image": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/25/USAT/93377555007-20261225-t-055814-z-773482565-rc-2-tepa-4-ofva-rtrmadp-3-christmasseasonnewyork.JPG?crop=8639,4861,x0,y449&width=3200&height=1801&format=pjpg&auto=webp",
-          "publishedAt": "2026-12-25T15:44:00Z",
-          "description": "Mayor Zohran Mamdani attended a Christmas midnight mass service at St. Patrick's Cathedral in New York City.",
+          "id": "https://www.newsweek.com/texas-governor-greg-abbotts-christmas-pardon-ends-womans-25-year-burden-12874209",
+          "title": "Texas Governor Greg Abbott’s Christmas Pardon Ends Woman’s 25-Year Burden",
+          "url": "https://www.newsweek.com/texas-governor-greg-abbotts-christmas-pardon-ends-womans-25-year-burden-12874209",
+          "source": "Newsweek",
+          "image": "https://assets.newsweek.com/wp-content/uploads/2026/12/Mindy-Browder.png?w=1200&crop=1",
+          "publishedAt": "2026-12-25T22:38:00Z",
+          "description": "Texas Governor Greg Abbott grants his last Christmas pardons after being voted out of office in the November midterms. See who made the list.",
+          "place": {
+            "id": "region:us-texas",
+            "name": "Texas",
+            "kind": "region",
+            "country": "United States",
+            "lat": 31.5,
+            "lon": -99.3
+          }
+        },
+        {
+          "id": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake",
+          "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+          "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake",
+          "source": "Al Jazeera",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2e6f1e4f3b0-1798205214.jpg?resize=1920%2C1440",
+          "publishedAt": "2026-12-25T22:19:48Z",
+          "description": "Iran’s spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
+          "place": {
+            "id": "country:iran",
+            "name": "Iran",
+            "kind": "country",
+            "country": "",
+            "lat": 32.166,
+            "lon": 54.931
+          }
+        },
+        {
+          "id": "https://www.wistv.com/2026/12/25/man-shot-multiple-times-found-dead-christmas-day-richland-county/",
+          "title": "Man shot multiple times, found dead on Christmas Day in Richland County",
+          "url": "https://www.wistv.com/2026/12/25/man-shot-multiple-times-found-dead-christmas-day-richland-county/",
+          "source": "WIS News 10",
+          "image": "https://gray-wistv-prod.gtv-cdn.com/resizer/v2/XE245M7JLRA2PI35NIIRTSHKDQ.jpg?auth=0b619450054e58ac65f9faa4878f9c7430bb8120c7bb41b462c06d8902c90208&width=1200&height=600&smart=true",
+          "publishedAt": "2026-12-25T21:58:00Z",
+          "description": "A man is dead after being found shot multiple times on Christmas Day in Richland County."
+        },
+        {
+          "id": "https://www.pbs.org/newshour/politics/incoming-democrats-muslims-sikhs-jains-and-more-raise-religious-diversity-at-all-levels-u-s-politics",
+          "title": "Incoming Democrats - Muslims, Sikhs, Jains and more - raise religious diversity at all levels U.S. politics",
+          "url": "https://www.pbs.org/newshour/politics/incoming-democrats-muslims-sikhs-jains-and-more-raise-religious-diversity-at-all-levels-u-s-politics",
+          "source": "PBS",
+          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2026-11-04T080734Z_283777655_RC2UGOATXW04_RTRMADP_3_USA-ELECTION-MICHIGAN-1024x713.jpg",
+          "publishedAt": "2026-12-25T21:56:44Z",
+          "description": "Elected representatives from diverse faiths say their beliefs will guide their policies and governance.",
+          "place": {
+            "id": "country:united-states",
+            "name": "United States",
+            "kind": "country",
+            "country": "",
+            "lat": 39.538,
+            "lon": -97.483
+          }
+        },
+        {
+          "id": "https://www.nbcnews.com/news/us-news/new-york-family-killed-car-crash-driving-wrongly-accused-son-home-jail-rcna616413",
+          "title": "New York family killed in car crash while driving wrongly accused son home from jail",
+          "url": "https://www.nbcnews.com/news/us-news/new-york-family-killed-car-crash-driving-wrongly-accused-son-home-jail-rcna616413",
+          "source": "NBC News",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261225-jordy-lopez-vl-217p-8b4818.jpg",
+          "publishedAt": "2026-12-25T21:47:18Z",
+          "description": "A Brooklyn man cleared of rape charges was killed in a car crash along with his parents and one of his brothers Wednesday night as they headed home from the jail where he had been held, according to authorities.",
           "place": {
             "id": "region:us-new-york-state",
             "name": "New York",
@@ -21,582 +81,13 @@
           }
         },
         {
-          "id": "https://www.euronews.com/2026/12/25/trumps-new-farm-law-sparks-concern-europe-protected-food-names",
-          "title": "Trump’s new farm law sparks concern in Europe over protected food names",
-          "url": "https://www.euronews.com/2026/12/25/trumps-new-farm-law-sparks-concern-europe-protected-food-names",
-          "source": "Euronews.com",
-          "image": "https://images.euronews.com/articles/stories/10/04/83/76/1200x675_cmsv2_68f6e300-bbae-580d-97c9-ce4fcf06498e-10048376.jpg",
-          "publishedAt": "2026-12-25T15:12:51Z",
-          "description": "From Germany’s Black Forest ham to Italy’s Gorgonzola and France’s Camembert, a new US farm law could undermine the international protection of traditional European food names. European producers fear not only economic losses but also the erosion of their regional culinary heritage.",
-          "place": {
-            "id": "country:germany",
-            "name": "Germany",
-            "kind": "country",
-            "country": "",
-            "lat": 50.962,
-            "lon": 9.678
-          }
-        },
-        {
-          "id": "https://www.pbs.org/newshour/politics/trump-says-he-likes-john-mcentee-but-questions-the-potential-2028-gop-hopefuls-position-on-iran",
-          "title": "Trump says he likes John McEntee but questions the potential 2028 GOP hopeful's position on Iran",
-          "url": "https://www.pbs.org/newshour/politics/trump-says-he-likes-john-mcentee-but-questions-the-potential-2028-gop-hopefuls-position-on-iran",
-          "source": "PBS",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26353041043114-1024x683.jpg",
-          "publishedAt": "2026-12-25T14:57:39Z",
-          "description": "McEntee, whose duties included carrying Trump's bags during his first term, criticized the Iran war at a recent Turning Point USA conference.",
-          "place": {
-            "id": "country:iran",
-            "name": "Iran",
-            "kind": "country",
-            "country": "",
-            "lat": 32.166,
-            "lon": 54.931
-          }
-        },
-        {
-          "id": "https://www.newser.com/story/402254/ex-va-gov-made-sure-confederate-statues-found-a-new-home.html",
-          "title": "Ex-Va. Gov Made Sure Confederate Statues Found a New Home",
-          "url": "https://www.newser.com/story/402254/ex-va-gov-made-sure-confederate-statues-found-a-new-home.html",
-          "source": "Newser",
-          "image": "https://cdn.newser.com/image/1732502-12-20261225091347.jpeg",
-          "publishedAt": "2026-12-25T14:47:00Z",
-          "description": "Virginia's outgoing governor didn't just pack up his office on his last full day in power—he quietly packed off two major Confederate monuments, too. Republican...",
-          "place": {
-            "id": "region:us-virginia",
-            "name": "Virginia",
-            "kind": "region",
-            "country": "United States",
-            "lat": 37.5,
-            "lon": -78.8
-          }
-        },
-        {
-          "id": "https://nypost.com/2026/12/25/us-news/amazon-cargo-thief-busted-after-allegedly-stealing-400k-trailer-and-fleeing-across-southern-california/",
-          "title": "Amazon cargo thief caught hauling $400K in stolen goods through Orange County",
-          "url": "https://nypost.com/2026/12/25/us-news/amazon-cargo-thief-busted-after-allegedly-stealing-400k-trailer-and-fleeing-across-southern-california/",
-          "source": "New York Post",
-          "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-zml10tt97-1798209117444.jpg?quality=75&strip=all&1798191315&w=1200",
-          "publishedAt": "2026-12-25T14:30:00Z",
-          "description": "Harpreet Singh was arrested in Brea after allegedly stealing an Amazon trailer packed with nearly $400,000 in merchandise from a Rialto warehouse."
-        },
-        {
-          "id": "https://www.tmz.com/2026/12/25/elderly-man-arrested-for-murder-in-colorado-after-five-decades/",
-          "title": "Elderly Man Arrested For Murder in Colorado After 56 Years on the lam",
-          "url": "https://www.tmz.com/2026/12/25/elderly-man-arrested-for-murder-in-colorado-after-five-decades/",
-          "source": "TMZ",
-          "image": "https://imagez.tmz.com/image/f7/16by9/2026/12/25/f74987eab64e487d8f983baa759511f7_xl.jpg",
-          "publishedAt": "2026-12-25T14:23:41Z",
-          "description": "A 75-year-old man was on the run for 56 years for allegedly sexually assaulting and murdering a teenage girl in Colorado -- but his luck finally ran out -- and now he's behind bars and charged with her slaying.",
-          "place": {
-            "id": "region:us-colorado",
-            "name": "Colorado",
-            "kind": "region",
-            "country": "United States",
-            "lat": 39,
-            "lon": -105.5
-          }
-        },
-        {
-          "id": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/",
-          "title": "Winter storm leaves damage, flooding and a \"bumpy ride\" for holiday travelers",
-          "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/",
-          "source": "CBS News",
-          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/25/3094d31c-59e2-4d38-a8aa-2b9136124fe3/thumbnail/1200x630/6179bf0d00d9eca42a0835c7d00effa8/gettyimages-2310718160.jpg",
-          "publishedAt": "2026-12-25T14:17:36Z",
-          "description": "The storm​ that snarled holiday travel plans for millions of Americans left behind a mess of snow-covered or flooded roadways, downed trees and power outages across the U.S.",
-          "place": {
-            "id": "country:united-states",
-            "name": "United States",
-            "kind": "country",
-            "country": "",
-            "lat": 39.538,
-            "lon": -97.483
-          }
-        },
-        {
-          "id": "https://www.independent.co.uk/news/world/americas/us-politics/trump-nbc-fake-news-iran-christmas-b3108396.html",
-          "title": "Trump gets in the Christmas spirit by barking ‘fake news’ at another reporter",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-nbc-fake-news-iran-christmas-b3108396.html",
-          "source": "The Independent",
-          "image": "https://static.independent.co.uk/2026/12/25/12/2026-12-25T025409Z_1143265803_RC2MEPAXIPDS_RTRMADP_3_USA-TRUMP.JPG?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-          "publishedAt": "2026-12-25T13:58:00Z",
-          "description": "After being asked about rebuilding US military bases damaged in Iranian strikes, the president dismissed the inquiry at Mar-a-Lago as a ‘setup question’",
-          "place": {
-            "id": "country:iran",
-            "name": "Iran",
-            "kind": "country",
-            "country": "",
-            "lat": 32.166,
-            "lon": 54.931
-          }
-        },
-        {
-          "id": "https://wchstv.com/news/local/troopers-west-virginia-man-arrested-in-tennessee-after-multi-county-chase-in-stolen-semi",
-          "title": "Troopers: West Virginia man arrested in Tennessee after multi-county chase in stolen semi",
-          "url": "https://wchstv.com/news/local/troopers-west-virginia-man-arrested-in-tennessee-after-multi-county-chase-in-stolen-semi",
-          "source": "WCHS",
-          "image": "https://wchstv.com/resources/media2/16x9/647/1320/7x0/90/879121ab-f54d-4e03-9cb0-2705779f59a5-Screenshot20261225081734.png",
-          "publishedAt": "2026-12-25T13:32:37Z",
-          "description": "WCHS ABC 8 provides local news, weather forecasts, traffic updates, notices of events and items of interest in the community, sports and entertainment programming for Charleston and nearby towns and communities in the Tri-State area, including Huntington, Dunbar, Marmet, Montgomery, Nitro, South Charleston, St. Albans, Cedar Grove, Chesapeake, Clendenin, East Bank, Glasgow, Pratt, Cross Lanes, Elkview, Pinch, Sissonville, Big Chimney, Cabin Creek, Chelyan, Davis Creek, Institute, Jefferson, Loudendale, Mink Shoals, Pocatalico, Quick, Quincy, Rand, Buffalo, Eleanor, Hurricane, Nitro, Poca, Winfield, Culloden, Fraziers Bottom, Hometown, Red House, Scott Depot, Teays Valley, Danville, Madison, Hamlin, Logan, Chapmanville, Man, Delbarton, Kermit, Gilbert, Matewan, Williamson, Summersville, Richwood, Flatwoods, Gassaway, Sutton, Spencer, Ravenswood, Ripley, Mason, Point Pleasant, Ashland, Pikeville, Ironton, Portsmouth, Gallipolis, and Athens.",
-          "place": {
-            "id": "region:us-west-virginia",
-            "name": "West Virginia",
-            "kind": "region",
-            "country": "United States",
-            "lat": 38.6,
-            "lon": -80.6
-          }
-        },
-        {
-          "id": "https://www.bbc.com/news/articles/ck055pjm7gyno",
-          "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-          "url": "https://www.bbc.com/news/articles/ck055pjm7gyno",
-          "source": "BBC",
-          "image": "https://ichef.bbci.co.uk/news/1024/branded_news/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
-          "publishedAt": "2026-12-25T13:26:26Z",
-          "description": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
-          "place": {
-            "id": "country:united-states",
-            "name": "United States",
-            "kind": "country",
-            "country": "",
-            "lat": 39.538,
-            "lon": -97.483
-          }
-        },
-        {
-          "id": "https://nypost.com/2026/12/25/us-news/suspect-75-arrested-for-murder-of-marilee-ruth-burt-15-who-vanished-56-years-ago/",
-          "title": "75-year-old suspect arrested for murder of girl, 15, who vanished 56 years ago",
-          "url": "https://nypost.com/2026/12/25/us-news/suspect-75-arrested-for-murder-of-marilee-ruth-burt-15-who-vanished-56-years-ago/",
-          "source": "New York Post",
-          "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/colorado-coldcase-murder-1970-arrest-comp.jpg?quality=75&strip=all&w=1200",
-          "publishedAt": "2026-12-25T13:15:00Z",
-          "description": "“After more than five decades, the Arapahoe County Sheriff’s Office has made an arrest,” the agency said in a statement."
-        },
-        {
-          "id": "https://www.foxnews.com/us/christmas-porch-pirate-suspect-arrested-florida-police-recover-70-packages-holiday",
-          "title": "St. Cloud, Florida police arrest 'real Grinch' accused of stealing 70 packages",
-          "url": "https://www.foxnews.com/us/christmas-porch-pirate-suspect-arrested-florida-police-recover-70-packages-holiday",
+          "id": "https://www.foxnews.com/us/federal-judge-rules-ice-violated-mexican-mans-rights-viral-seattle-airport-arrest",
+          "title": "Judge rules ICE violated rights of Mexican man arrested at Seattle airport",
+          "url": "https://www.foxnews.com/us/federal-judge-rules-ice-violated-mexican-mans-rights-viral-seattle-airport-arrest",
           "source": "Fox News",
-          "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/porch-pirate-feature-photo-1.jpg",
-          "publishedAt": "2026-12-25T13:07:55Z",
-          "description": "St. Cloud, Florida police say the \"real Grinch\" is caught after a drone tracked Andy Joseph Ponce, 44, for allegedly stealing around 70 packages off porches before Christmas.",
-          "place": {
-            "id": "region:us-florida",
-            "name": "Florida",
-            "kind": "region",
-            "country": "United States",
-            "lat": 28.6,
-            "lon": -82.4
-          }
-        },
-        {
-          "id": "https://www.wpbf.com/article/south-florida-christmas-day-forecast-40s-50s/74793420",
-          "title": "South Florida Christmas Day forecast: highs in the 50s and 60s",
-          "url": "https://www.wpbf.com/article/south-florida-christmas-day-forecast-40s-50s/74793420",
-          "source": "WPBF",
-          "image": "https://kubrick.htvapps.com/htv-prod/images/494e69e4-c38b-4afe-ac54-505b9c8480c7.jpg?crop=1.00xw%3A1.00xh%3B0%2C0&resize=1200%3A*",
-          "publishedAt": "2026-12-25T13:01:00Z",
-          "description": "Christmas Day temperatures are dropping into the 40s and 50s across South Florida, with gusty winds making it feel even colder.",
-          "place": {
-            "id": "region:us-florida",
-            "name": "Florida",
-            "kind": "region",
-            "country": "United States",
-            "lat": 28.6,
-            "lon": -82.4
-          }
-        },
-        {
-          "id": "https://www.wmtw.com/article/rain-and-flooding-risk-continue-this-christmas-in-maine/74793437",
-          "title": "Rain and flooding risk continue this Christmas",
-          "url": "https://www.wmtw.com/article/rain-and-flooding-risk-continue-this-christmas-in-maine/74793437",
-          "source": "WMTW",
-          "image": "https://kubrick.htvapps.com/htv-prod/images/05b5365b-99fa-44b2-a3f7-6fe0047601ec.png?crop=1.00xw%3A1.00xh%3B0%2C0&resize=1200%3A*",
-          "publishedAt": "2026-12-25T12:59:00Z",
-          "description": "Maine will have continuing threats for widespread flooding and high wind gusts for Christmas morning",
-          "place": {
-            "id": "region:us-maine",
-            "name": "Maine",
-            "kind": "region",
-            "country": "United States",
-            "lat": 45.4,
-            "lon": -69.2
-          }
-        },
-        {
-          "id": "https://www.wmtw.com/article/oxford-county-bridge-feared-washed-out-as-flooding-cuts-off-homes/74792252",
-          "title": "Oxford County bridge feared washed out as flooding cuts off homes",
-          "url": "https://www.wmtw.com/article/oxford-county-bridge-feared-washed-out-as-flooding-cuts-off-homes/74792252",
-          "source": "WMTW",
-          "image": "https://kubrick.htvapps.com/vidthumb/6c25cd0a-f8f7-4436-99a2-c9c4b2838ac2/0cbae957-f198-4534-b416-d055647da630.jpeg?crop=1xw%3A0.995575221239xh%3Bcenter%2Ctop&resize=1200%3A*",
-          "publishedAt": "2026-12-25T12:31:00Z",
-          "description": "“We’re 95% sure the bridge has washed out and is moving downstream,” said David Goodwin, a deputy chief in Greenwood."
-        },
-        {
-          "id": "https://www.nbcwashington.com/news/national-international/trump-christmas-eve-calls-kids-service-members/4200011/",
-          "title": "What Trump told kids and service members on Christmas Eve",
-          "url": "https://www.nbcwashington.com/news/national-international/trump-christmas-eve-calls-kids-service-members/4200011/",
-          "source": "NBC4 Washington",
-          "image": "https://media.nbcwashington.com/2026/12/AP26358819759659.jpg?quality=85&strip=all&resize=1200%2C675",
-          "publishedAt": "2026-12-25T12:08:10Z",
-          "description": "President Donald Trump spent part of his Christmas Eve speaking with children and military members."
-        },
-        {
-          "id": "https://www.sfchronicle.com/weather/article/storms-el-nino-rain-22595816.php",
-          "title": "California stares down blockbuster amount of rain, snow next week",
-          "url": "https://www.sfchronicle.com/weather/article/storms-el-nino-rain-22595816.php",
-          "source": "San Francisco Chronicle",
-          "image": "https://s.hdnux.com/photos/01/70/23/17/31536126/3/rawImage.jpg",
-          "publishedAt": "2026-12-25T12:01:14Z",
-          "description": "San Francisco could get nearly a third of a year's rain in 10 days, and the storms may not stop there.",
-          "place": {
-            "id": "region:us-california",
-            "name": "California",
-            "kind": "region",
-            "country": "United States",
-            "lat": 37.2,
-            "lon": -119.5
-          }
-        },
-        {
-          "id": "https://weather.com/2026/12/25/forecast/regional/wet-new-year-california-pacific-storms-sierra-snow",
-          "title": "California storms bring heavy rain, feet of Sierra snow",
-          "url": "https://weather.com/2026/12/25/forecast/regional/wet-new-year-california-pacific-storms-sierra-snow",
-          "source": "The Weather Channel",
-          "image": "https://s.w-x.co/wxnext/img/1225Westrainandsnow-a06325.gif",
-          "publishedAt": "2026-12-25T11:40:00Z",
-          "description": "Pacific storms soak California after Christmas, burying the Sierra in feet of snow and dumping 6+ inches of rain on Northern California into the new year.",
-          "place": {
-            "id": "region:us-california",
-            "name": "California",
-            "kind": "region",
-            "country": "United States",
-            "lat": 37.2,
-            "lon": -119.5
-          }
-        },
-        {
-          "id": "https://weather.com/2026/12/25/sports-recreation/ski/east-coast-bomb-cyclone-winds-flooding-northeast",
-          "title": "Potential East Coast bomb cyclone to hit Northeast Monday",
-          "url": "https://weather.com/2026/12/25/sports-recreation/ski/east-coast-bomb-cyclone-winds-flooding-northeast",
-          "source": "The Weather Channel",
-          "image": "https://s.w-x.co/wxnext/img/ECoast-bomb-cyclone-promo-23dec-cf4cfd.png",
-          "publishedAt": "2026-12-25T11:05:00Z",
-          "description": "There's no rest after Christmas. A powerful East Coast storm could bring heavy rain, coastal flooding, high winds and interior snow to the Northeast."
-        },
-        {
-          "id": "https://fortune.com/2026/12/25/trump-farm-bill-loan-limits-farm-debt-beef-labels/",
-          "title": "Trump's farm bill lets farmers borrow nearly twice as much, just as debt heads for $607 billion",
-          "url": "https://fortune.com/2026/12/25/trump-farm-bill-loan-limits-farm-debt-beef-labels/",
-          "source": "Fortune",
-          "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2283454911.jpg?resize=1200,600",
-          "publishedAt": "2026-12-25T10:42:00Z",
-          "description": "The cap on a direct USDA operating loan jumps to $750,000 from $400,000, while farm income is forecast to fall nearly 15% after inflation."
-        }
-      ],
-      "fetchedAt": 1798256745313
-    },
-    "international": {
-      "stories": [
-        {
-          "id": "https://citizen.digital/article/pakistan-shuts-al-jazeera-office-after-coverage-of-militant-attack-n396149",
-          "title": "Pakistan shuts Al Jazeera office after coverage of militant attack",
-          "url": "https://citizen.digital/article/pakistan-shuts-al-jazeera-office-after-coverage-of-militant-attack-n396149",
-          "source": "Citizen Digital",
-          "image": "https://assets.citizen.digital/178888/ce51fb90-f93a-4b16-a832-6f5253ec4786_Al-Jazeera.jpeg?x-image-process=image/resize,m_mfit,w_1200,h_630,limit_0/crop,w_1200,h_630,g_top/format,jpg/quality,q_80",
-          "publishedAt": "2026-12-25T15:43:58Z",
-          "description": "Relations between Pakistan and Al Jazeera have soured in recent months.",
-          "place": {
-            "id": "country:pakistan",
-            "name": "Pakistan",
-            "kind": "country",
-            "country": "",
-            "lat": 29.328,
-            "lon": 68.546
-          }
-        },
-        {
-          "id": "https://www.nampa.org/text/23098699",
-          "title": "1st LD-Writethru: China, Myanmar, Thailand police arrest 478 suspects in crackdown on telecom scam",
-          "url": "https://www.nampa.org/text/23098699",
-          "source": "www.nampa.org",
-          "image": "https://www.nampa.org/storage/images/nampa-office-windhoek.webp",
-          "publishedAt": "2026-12-25T15:40:08Z",
-          "description": "BEIJING, Dec. 25 (Xinhua) -- Police from China, Myanmar and Thailand have arrested 478 suspects linked to telecom fraud in Myanmar's Myawaddy region through recent joint law enforcement operations, China's Ministry of Public Security (MPS) said Friday.\nThe operations were conducted under the framework of the International Alliance Combating Telecom and Cyber Fraud, as the three countries stepped up efforts to crack down on scam compounds in th...",
-          "place": {
-            "id": "country:myanmar",
-            "name": "Myanmar",
-            "kind": "country",
-            "country": "",
-            "lat": 21.574,
-            "lon": 95.804
-          }
-        },
-        {
-          "id": "https://www.nampa.org/text/23098706",
-          "title": "One Person Killed, Another Severely Injured After Shooting in Paris Suburb - Reports",
-          "url": "https://www.nampa.org/text/23098706",
-          "source": "www.nampa.org",
-          "image": "https://www.nampa.org/storage/images/nampa-office-windhoek.webp",
-          "publishedAt": "2026-12-25T15:40:06Z",
-          "description": "MOSCOW, December 25 (RIA Novosti) - One person was killed and another was severely wounded following a shooting in a Paris suburb, the shooter is being sought, the BFMTV broadcaster reported on Friday, citing a police source.\nThe shooting took place around noon on Friday in the town of Villejuif, near an area known for drug dealing, the broadcaster reported.\nPolice have cordoned off the scene, and the second victim has been taken to a hospital in...",
-          "place": {
-            "id": "city:france-paris",
-            "name": "Paris",
-            "kind": "city",
-            "country": "France",
-            "lat": 48.869,
-            "lon": 2.331
-          }
-        },
-        {
-          "id": "https://www.nampa.org/text/23098705",
-          "title": "Defense Spending Takes 3rd Place in Russia's Federal Budget - Putin",
-          "url": "https://www.nampa.org/text/23098705",
-          "source": "www.nampa.org",
-          "image": "https://www.nampa.org/storage/images/nampa-office-windhoek.webp",
-          "publishedAt": "2026-12-25T15:40:05Z",
-          "description": "MOSCOW, December 25 (RIA Novosti) - Defense is the third-largest spending item in Russia's federal budget, Russian President Vladimir Putin said on Friday.\nIn total expenditure of our budget, the federal budget, defense spending takes third place, Putin told members of the cabinet at an annual pre-New Year meeting.\nPutin noted that it is important to maintain a balance between addressing issues in the civilian sphere and strengthening the count...",
-          "place": {
-            "id": "country:russia",
-            "name": "Russia",
-            "kind": "country",
-            "country": "",
-            "lat": 58.249,
-            "lon": 44.686
-          }
-        },
-        {
-          "id": "https://en.royanews.tv/news/77617/Iran-designates-Australian-navy-as-%E2%80%98terrorist-organization%E2%80%99-after-IRGC-listing",
-          "title": "Iran designates Australian navy as ‘terrorist organization’ after IRGC listing",
-          "url": "https://en.royanews.tv/news/77617/Iran-designates-Australian-navy-as-%E2%80%98terrorist-organization%E2%80%99-after-IRGC-listing",
-          "source": "Roya News English",
-          "image": "https://img.royanews.tv/imagechanger/Size728Q70/storage/english/news/20261225/6b2e864bb53451798211147.jpg",
-          "publishedAt": "2026-12-25T15:36:06Z",
-          "description": "Canberra had listed the IRGC as a state sponsor of terrorism on Nov. 27, 2025, following intelligence assessments linking it to arson attacks on Jewish sites…",
-          "place": {
-            "id": "country:iran",
-            "name": "Iran",
-            "kind": "country",
-            "country": "",
-            "lat": 32.166,
-            "lon": 54.931
-          }
-        },
-        {
-          "id": "https://www.yahoo.com/entertainment/celebrity/royals/articles/king-charles-calls-forgiveness-christmas-153403953.html",
-          "title": "King Charles Calls for ‘Forgiveness’ in Christmas Day Speech as Royal Family Remains Divided",
-          "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/king-charles-calls-forgiveness-christmas-153403953.html",
-          "source": "Yahoo",
-          "image": "https://s.yimg.com/lo/mysterio/api/eba8d7e137bb34d695f07aa70d20637c69d896dc83ea26deaac65be60c790b79/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F7d798f965adb62a4f970d1f73b5226e9.jpg",
-          "publishedAt": "2026-12-25T15:34:03Z",
-          "description": "The monarch delivered his annual Christmas message from his beloved private home, Highgrove, as Prince Harry and Meghan Markle spent another holiday apart from the royal family"
-        },
-        {
-          "id": "https://www.irishtimes.com/world/us/2026/12/25/christmas-storm-disrupts-thousands-of-us-flights/",
-          "title": "Christmas storm disrupts more than 1,000 US flights and leaves 230,000 homes without power",
-          "url": "https://www.irishtimes.com/world/us/2026/12/25/christmas-storm-disrupts-thousands-of-us-flights/",
-          "source": "The Irish Times",
-          "image": "https://www.irishtimes.com/resizer/v2/SA6PMB4URD3FKXQ2XO3RKPQ57A.jpg?smart=true&auth=ba1b61d972901a9b828a06af0d051cc4ced99f26593e976398d13e626af2c876&width=1200&height=630",
-          "publishedAt": "2026-12-25T15:33:29Z",
-          "description": "Flood watches issued across most of New Jersey, after rainfall a day earlier shattered Christmas Eve rain records",
-          "place": {
-            "id": "country:united-states",
-            "name": "United States",
-            "kind": "country",
-            "country": "",
-            "lat": 39.538,
-            "lon": -97.483
-          }
-        },
-        {
-          "id": "https://www.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
-          "title": "Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI",
-          "url": "https://www.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
-          "source": "CNN",
-          "image": "https://media.cnn.com/api/v1/images/stellar/prod/ap26359400014266.jpg?c=16x9&q=w_800,c_fill",
-          "publishedAt": "2026-12-25T15:31:33Z",
-          "description": "Pope Leo says the world needs a “wake-up call” about the advances of technology and disregard for international law, using his Christmas Day message to warn about the risks of artificial intelligence and misuse of power."
-        },
-        {
-          "id": "https://www.cp24.com/news/world/2026/12/25/king-charles-gives-his-annual-christmas-speech-heres-what-he-said/",
-          "title": "King Charles to attend church service, queen sick",
-          "url": "https://www.cp24.com/news/world/2026/12/25/king-charles-gives-his-annual-christmas-speech-heres-what-he-said/",
-          "source": "CP24",
-          "image": "https://www.cp24.com/resizer/v2/KQNEZE4I7JHE5JAP5UFY4V4L4A.jpg?smart=true&auth=0d58b8ab4e71ca982c1d95ecd2654a1d75606fde13511ef669e3b703ffaa4997&width=1200&height=630",
-          "publishedAt": "2026-12-25T15:31:07Z",
-          "description": "King Charles III used his annual Christmas Day speech broadcast on Friday to remind people that in a world of rapidly advancing technology, compassion and selflessness are what sets humans apart from machines."
-        },
-        {
-          "id": "https://www.billionaires.africa/2026/12/25/african-wealth-briefing-christmas-day-fri-dec-25-2026/",
-          "title": "African Wealth Briefing - Christmas Day, Fri., Dec. 25, 2026",
-          "url": "https://www.billionaires.africa/2026/12/25/african-wealth-briefing-christmas-day-fri-dec-25-2026/",
-          "source": "Billionaires.Africa",
-          "image": "https://storage.ghost.io/c/08/35/0835e1b0-0cd7-4c1a-8c28-d6f7bc4d9c84/content/images/2026/12/Dec.-25.png",
-          "publishedAt": "2026-12-25T15:30:57Z",
-          "description": "Merry Christmas. Sanlam cleared the last hurdle to take Santam private, Nigeria's new 10% free-float rule left Aliko Dangote's refinery 143 million shares short, and companies controlled by Dangote and Abdul Samad Rabiu sued the central bank for ₦700 billion.",
-          "place": {
-            "id": "country:nigeria",
-            "name": "Nigeria",
-            "kind": "country",
-            "country": "",
-            "lat": 9.44,
-            "lon": 7.503
-          }
-        },
-        {
-          "id": "https://www.foxnews.com/world/russia-ukraine-trade-blame-over-drone-strikes-violating-christmas-ceasefire",
-          "title": "Ukraine Christmas ceasefire unravels as Russia, Ukraine report attacks",
-          "url": "https://www.foxnews.com/world/russia-ukraine-trade-blame-over-drone-strikes-violating-christmas-ceasefire",
-          "source": "Fox News",
-          "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/russian-tanks-kyiv.jpg",
-          "publishedAt": "2026-12-25T15:27:46Z",
-          "description": "Ukraine's Christmas ceasefire appeared to unravel as Russia and Ukraine each blamed the other for front-line attacks that killed and wounded civilians.",
-          "place": {
-            "id": "country:ukraine",
-            "name": "Ukraine",
-            "kind": "country",
-            "country": "",
-            "lat": 49.725,
-            "lon": 32.141
-          }
-        },
-        {
-          "id": "https://www.rediff.com/news/commentary/2026/dec/25/2-more-tankers-catch-fire-after-hitting-naval-mines-irgc/d62f1ce5ae9dc96f7cace6cdc90f33f1",
-          "title": "2 more tankers catch fire after hitting naval mines: IRGC",
-          "url": "https://www.rediff.com/news/commentary/2026/dec/25/2-more-tankers-catch-fire-after-hitting-naval-mines-irgc/d62f1ce5ae9dc96f7cace6cdc90f33f1",
-          "source": "Rediff.com",
-          "image": "https://im.rediff.com/news/2025/dec/01ship-hit-by-ukraine-drone.jpg",
-          "publishedAt": "2026-12-25T15:25:19Z",
-          "description": "Two oil tankers burst into flames following two separate explosions in waters lying east of the Strait of Hormuz and north of Ghanam Island after striking naval mines, the Navy of"
-        },
-        {
-          "id": "https://voennoedelo.com/en/posts/id23957-ukraine-says-russia-may-be-using-missiles-transferred-to-settle-gas-debt-in-1999",
-          "title": "Ukraine Says Russia May Be Using Missiles Transferred to Settle Gas Debt in 1999",
-          "url": "https://voennoedelo.com/en/posts/id23957-ukraine-says-russia-may-be-using-missiles-transferred-to-settle-gas-debt-in-1999",
-          "source": "Военное дело",
-          "image": "https://voennoedelo.com/uploads/en_materials/big/l0YLDq4JWrEolgC8OxmV.jpg",
-          "publishedAt": "2026-12-25T15:23:03Z",
-          "description": "Ukraine's Air Force suggests Russia may be using Kh-55 cruise missiles transferred by Kiev under a $275 million agreement to partially settle its gas debt in 1999.",
-          "place": {
-            "id": "country:ukraine",
-            "name": "Ukraine",
-            "kind": "country",
-            "country": "",
-            "lat": 49.725,
-            "lon": 32.141
-          }
-        },
-        {
-          "id": "https://kyivindependent.com/russia-reopens-then-closes-crimean-bridge-to-car-traffic-within-hours/",
-          "title": "Russia reopens, then closes Crimean Bridge to car traffic within hours",
-          "url": "https://kyivindependent.com/russia-reopens-then-closes-crimean-bridge-to-car-traffic-within-hours/",
-          "source": "The Kyiv Independent",
-          "image": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2309946857_20261225-150623_20261225-150641-16x9.jpg",
-          "publishedAt": "2026-12-25T15:13:12Z",
-          "description": "The bridge serves as a key supply route for Russian forces in occupied Crimea and southern Ukraine.",
-          "place": {
-            "id": "region:crimea",
-            "name": "Crimea",
-            "kind": "region",
-            "country": "Ukraine",
-            "lat": 45.3,
-            "lon": 34.4
-          }
-        },
-        {
-          "id": "https://www.yahoo.com/news/us/articles/king-charles-shows-moves-times-151231036.html",
-          "title": "King Charles shows he moves with the times as he delivers Christmas Day speech on AI",
-          "url": "https://www.yahoo.com/news/us/articles/king-charles-shows-moves-times-151231036.html",
-          "source": "Yahoo",
-          "image": "https://s.yimg.com/lo/mysterio/api/88db669acc1afd50da5e5c7d7483a226228f225ccd7d87a3a42b47ca6e76258b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhello_us_861%2F2839060aa11236dd3dce7c013344d16f.jpg",
-          "publishedAt": "2026-12-25T15:12:31Z",
-          "description": "In a rare glimpse inside his private Highgrove home, the King cautions that human compassion must never be eclipsed by the march of technology."
-        },
-        {
-          "id": "https://www.straitstimes.com/asia/se-asia/indonesia-to-close-its-popular-mount-rinjani-hiking-trails-for-three-months-from-jan-1",
-          "title": "Indonesia to close its popular Mount Rinjani hiking trails for three months from Jan 1",
-          "url": "https://www.straitstimes.com/asia/se-asia/indonesia-to-close-its-popular-mount-rinjani-hiking-trails-for-three-months-from-jan-1",
-          "source": "The Straits Times",
-          "image": "https://cassette.sphdigital.com.sg/image/straitstimes/d9198fd95aa0e3aa7e5317d87f60d82d3ed073a7d2857d9e23150cc934395cf0?t=og",
-          "publishedAt": "2026-12-25T15:12:00Z",
-          "description": "This comes amid concerns over extreme weather and to facilitate ecosystem recovery. Read more at straitstimes.com.",
-          "place": {
-            "id": "country:indonesia",
-            "name": "Indonesia",
-            "kind": "country",
-            "country": "",
-            "lat": -0.954,
-            "lon": 101.893
-          }
-        },
-        {
-          "id": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
-          "title": "Finland says it likely shot down an armed Russian cruise missile",
-          "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
-          "source": "Al Jazeera",
-          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T112831Z_1875917162_RC2QDPAZCQN9_RTRMADP_3_UKRAINE-CRISIS-FINLAND-RUSSIA-1798205996.jpg?resize=1920%2C1440",
-          "publishedAt": "2026-12-25T15:11:15Z",
-          "description": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
-          "place": {
-            "id": "country:finland",
-            "name": "Finland",
-            "kind": "country",
-            "country": "",
-            "lat": 63.252,
-            "lon": 27.276
-          }
-        },
-        {
-          "id": "https://www.bbc.com/news/articles/c9m2201g30l7o",
-          "title": "Technology must never eclipse light of humanity",
-          "url": "https://www.bbc.com/news/articles/c9m2201g30l7o",
-          "source": "BBC",
-          "image": "https://ichef.bbci.co.uk/news/1024/branded_news/e398/live/00d95250-0076-11f2-857b-116d6e26972c.jpg",
-          "publishedAt": "2026-12-25T15:10:04Z",
-          "description": "This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home."
-        },
-        {
-          "id": "https://www.africanews.com/2026/12/25/ivory-coast-opposition-party-temporarily-suspended-over-leadership-row-media-reports/",
-          "title": "Ivory Coast opposition party temporarily suspended over leadership row, media reports",
-          "url": "https://www.africanews.com/2026/12/25/ivory-coast-opposition-party-temporarily-suspended-over-leadership-row-media-reports/",
-          "source": "Africanews",
-          "image": "https://images.euronews.com/articles/stories/09/96/40/93/1024x538_cmsv2_dd604de6-7263-58f4-84be-cbf2543c694c-9964093.jpg",
-          "publishedAt": "2026-12-25T15:05:23Z",
-          "description": "Ivorian opposition Democratic Party of Côte d’Ivoire has been temporarily suspended, according to media reports on Friday. The suspension is expected to stand until the party settles a row over its leadership.",
-          "place": {
-            "id": "country:cote-d-ivoire",
-            "name": "Côte d'Ivoire",
-            "kind": "country",
-            "country": "",
-            "lat": 7.491,
-            "lon": -5.569
-          }
-        },
-        {
-          "id": "https://www.ancient-origins.net/news-history-archaeology/sealed-pompeii-cesspit-yields-60-gallons-of-ancient-waste-and-seven-glass-perfume-bottles-00128594",
-          "title": "Sealed Pompeii Cesspit Yields 60 Gallons of Ancient Waste and Seven Glass Perfume Bottles",
-          "url": "https://www.ancient-origins.net/news-history-archaeology/sealed-pompeii-cesspit-yields-60-gallons-of-ancient-waste-and-seven-glass-perfume-bottles-00128594",
-          "source": "Ancient Origins",
-          "image": "https://www.ancient-origins.net/sites/default/files/field/image/ao-pompeii-FEATURED-1200x630.jpg",
-          "publishedAt": "2026-12-25T15:04:24Z",
-          "description": "A sealed latrine and two cesspits at Pompeii's House of Queen Carolina yielded 60 gallons of AD 79 sediment, fig seeds, fish bones and perfume bottles."
-        }
-      ],
-      "fetchedAt": 1798256750496
-    },
-    "sports": {
-      "stories": [
-        {
-          "id": "https://www.theguardian.com/sport/2026/dec/25/nfl-playoff-race-rams-seahawks-broncos-chiefs-dolphins",
-          "title": "NFL playoff race: Rams put their season on the line in Seattle on Christmas Day",
-          "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-playoff-race-rams-seahawks-broncos-chiefs-dolphins",
-          "source": "The Guardian",
-          "image": "https://i.guim.co.uk/img/media/5111b8e1f1249d8fa927f9c0eb2f6274fc5b6603/278_0_2775_2220/master/2775.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d9701b3b5ffafa448ac56c15e2c22dae",
-          "publishedAt": "2026-12-25T15:45:00Z",
-          "description": "A Christmas Day win would put the Rams level with Seattle in the race for the NFC’s final wildcard spot. Defeat would all but end their playoff hopes",
+          "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/cartwright-judge-airport.jpg",
+          "publishedAt": "2026-12-25T21:33:25Z",
+          "description": "Judge Tiffany Cartwright granted Ricardo Larrondo Mendoza's habeas corpus petition, ruling ICE violated his rights by arresting him at a Seattle airport.",
           "place": {
             "id": "city:united-states-seattle",
             "name": "Seattle",
@@ -607,436 +98,258 @@
           }
         },
         {
-          "id": "https://www.goal.com/en/news/hazard-on-sitting-at-a-table-with-messi-and-cristiano-yes-to-serve-them-food-and-drinks/blt7786c54735df176e",
-          "title": "Hazard on sitting at a table with Messi and Cristiano: Yes, to serve them food and drinks",
-          "url": "https://www.goal.com/en/news/hazard-on-sitting-at-a-table-with-messi-and-cristiano-yes-to-serve-them-food-and-drinks/blt7786c54735df176e",
-          "source": "Goal.com",
-          "image": "https://assets.goal.com/images/v3/imago-sport-1074138625/crop/MM5DCOJRG45DCMBXHA5G433XMU5DAORVGM4A====/imago-image.jpeg",
-          "publishedAt": "2026-12-25T15:41:05Z",
-          "description": "Eden Hazard, the former Chelsea and Real Madrid star, has reignited the debate over his true potential and his standing among football's stars after insisting that, at the peak of his Premier League form, he felt he was on Cristiano Ronaldo's level in purely footballing terms.",
+          "id": "https://komonews.com/news/local/restaurants-react-to-seattle-mayors-plan-to-address-wave-of-break-ins-at-small-businesses",
+          "title": "Restaurants react to Seattle mayor's plan to address wave of break-ins at small businesses",
+          "url": "https://komonews.com/news/local/restaurants-react-to-seattle-mayors-plan-to-address-wave-of-break-ins-at-small-businesses",
+          "source": "KOMO",
+          "image": "https://komonews.com/resources/media2/16x9/1006/1320/0x64/90/86c1bef8-344e-42d1-9bb9-5c07f9170f93-FTP24TYLER11PPKGWILSONBREAKINRESPONSEARP.movframe150.png",
+          "publishedAt": "2026-12-25T21:22:54Z",
+          "description": "Seattle Mayor Katie Wilson announced efforts to address a recent wave of break-ins targeting small businesses across the city, as some restaurant and bar owners expressed growing frustration.",
           "place": {
-            "id": "city:spain-madrid",
-            "name": "Madrid",
+            "id": "city:united-states-seattle",
+            "name": "Seattle",
             "kind": "city",
-            "country": "Spain",
-            "lat": 40.402,
-            "lon": -3.685
+            "country": "United States",
+            "lat": 47.572,
+            "lon": -122.342
           }
         },
         {
-          "id": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi",
-          "title": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
-          "url": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi",
-          "source": "Al Jazeera",
-          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-24T224143Z_1804876241_UP1EMCO1R1H8L_RTRMADP_3_BOXING-HEAVYWEIGHT-PAUL-DOUMBE-1798176994.jpg?resize=1920%2C1440",
-          "publishedAt": "2026-12-25T15:39:10Z",
-          "description": "YouTuber-turned-boxer Paul was knocked out by Doumbe in another brutal defeat on his return to the ring after a year.",
+          "id": "https://www.newsweek.com/judge-rebukes-trump-admin-over-seattle-airport-ice-arrest-caught-on-video-12874077",
+          "title": "Judge Rebukes Trump Admin Over Seattle Airport ICE Arrest Caught on Video",
+          "url": "https://www.newsweek.com/judge-rebukes-trump-admin-over-seattle-airport-ice-arrest-caught-on-video-12874077",
+          "source": "Newsweek",
+          "image": "https://assets.newsweek.com/wp-content/uploads/2026/12/AP26348712100965.jpg?w=1200&crop=1",
+          "publishedAt": "2026-12-25T21:16:00Z",
+          "description": "The confrontation showed masked federal agents detaining passengers on a jet bridge as family members and bystanders protested.",
           "place": {
-            "id": "city:united-arab-emirates-dubai",
-            "name": "Dubai",
+            "id": "city:united-states-seattle",
+            "name": "Seattle",
             "kind": "city",
-            "country": "United Arab Emirates",
-            "lat": 25.232,
-            "lon": 55.278
+            "country": "United States",
+            "lat": 47.572,
+            "lon": -122.342
           }
         },
         {
-          "id": "https://www.theguardian.com/sport/2026/dec/25/clarence-munyai-south-africa-200m-record-holder-dies-aged-28",
-          "title": "Clarence Munyai, South Africa’s 200m record holder, dies aged 28",
-          "url": "https://www.theguardian.com/sport/2026/dec/25/clarence-munyai-south-africa-200m-record-holder-dies-aged-28",
-          "source": "The Guardian",
-          "image": "https://i.guim.co.uk/img/media/7ef0ce0866a22f067bd039e602cdea104838aeb9/484_321_3883_3107/master/3883.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f91bd2b01e8450b4b9352cd04e986099",
-          "publishedAt": "2026-12-25T15:38:00Z",
-          "description": "The family of Clarence Munyai, a 200m bronze ⁠medallist at the 2022 African ​Championships, said his death had ‘left a great void in our hearts’",
+          "id": "https://www.newsweek.com/map-trumps-presidential-library-plans-dwarf-those-of-his-predecessors-12872429",
+          "title": "Map: Trump’s Presidential Library Plans Dwarf Those of His Predecessors",
+          "url": "https://www.newsweek.com/map-trumps-presidential-library-plans-dwarf-those-of-his-predecessors-12872429",
+          "source": "Newsweek",
+          "image": "https://assets.newsweek.com/wp-content/uploads/2026/12/Image-12-24-26-at-8-02-PM.png?w=1200&crop=1",
+          "publishedAt": "2026-12-25T21:15:00Z",
+          "description": "A federal judge has dismissed a lawsuit challenging President Donald Trump's planned presidential library in Miami.",
           "place": {
-            "id": "country:south-africa",
-            "name": "South Africa",
-            "kind": "country",
-            "country": "",
-            "lat": -29.709,
-            "lon": 23.666
+            "id": "city:united-states-miami",
+            "name": "Miami",
+            "kind": "city",
+            "country": "United States",
+            "lat": 25.79,
+            "lon": -80.226
           }
         },
         {
-          "id": "https://sports.yahoo.com/nba/articles/celtics-heat-good-injury-news-153654345.html",
-          "title": "Celtics, Heat get good injury news ahead of Christmas Day game",
-          "url": "https://sports.yahoo.com/nba/articles/celtics-heat-good-injury-news-153654345.html",
-          "source": "Yahoo Sports",
-          "image": "https://s.yimg.com/lo/mysterio/api/fea112ff278962c4478e77f4660470360b35cee80329fc1e87680d9dd135b678/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fec19039ee093963a5d714b91f1e309c6.jpg",
-          "publishedAt": "2026-12-25T15:36:54Z",
-          "description": "Both teams will be at full strength ahead of the marquee match-up."
+          "id": "https://www.kiro7.com/news/local/pse-warns-possible-multi-day-power-outages-another-powerful-storm-approaches-western-washington/4UXACU4NFZCDVICL5YNV4YRFSE/",
+          "title": "PSE warns of multi-day outages as windstorm approaches King County",
+          "url": "https://www.kiro7.com/news/local/pse-warns-possible-multi-day-power-outages-another-powerful-storm-approaches-western-washington/4UXACU4NFZCDVICL5YNV4YRFSE/",
+          "source": "KIRO 7 News Seattle",
+          "image": "https://cmg-cmg-tv-10090-prod.cdn.arcpublishing.com/resizer/v2/https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fcmg%2FIR5HZMDWLJABPIPONYXPI5F3WA.png?auth=8d0e646b162a20024df9bc5c45101f83ebedb88c9ae4f27f01d95018dc5a1d2f&width=1200&height=630&smart=true",
+          "publishedAt": "2026-12-25T20:58:51Z",
+          "description": "Puget Sound Energy warns another powerful windstorm could cause multi-day outages in East King County as crews continue restoring power from last weekend's storm."
         },
         {
-          "id": "https://sports.yahoo.com/soccer/articles/j-rgen-klopp-gets-reacquainted-153000613.html",
-          "title": "Jürgen Klopp gets reacquainted with the Bundesliga",
-          "url": "https://sports.yahoo.com/soccer/articles/j-rgen-klopp-gets-reacquainted-153000613.html",
-          "source": "Yahoo Sports",
-          "image": "https://s.yimg.com/lo/mysterio/api/7859d8490d1470e7bb6b50acee3422c2d5396b72fd390a42d6d3376ad4c1a32c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F1ac133a9b30771c7c37dc8cbb1d7f1e6.jpg",
-          "publishedAt": "2026-12-25T15:30:00Z",
-          "description": "The German MNT boss jumps back in at an exciting time. With FC Bayern faltering, it’s a wide-open BuLi.",
+          "id": "https://komonews.com/news/local/pse-warns-of-more-multi-day-power-outages-as-another-storm-approaches-western-washington-winter-snow-wind-christmas-holiday-king-pierce-county-national-weather-service-nws",
+          "title": "PSE warns of more multi-day power outages as another storm approaches western Washington",
+          "url": "https://komonews.com/news/local/pse-warns-of-more-multi-day-power-outages-as-another-storm-approaches-western-washington-winter-snow-wind-christmas-holiday-king-pierce-county-national-weather-service-nws",
+          "source": "KOMO",
+          "image": "https://komonews.com/resources/media2/3x4/702/1320/0x0/90/64a6cf33-13da-48a5-bb10-e775e299a2f0-qwlreasd.png?crop_fill=1&size=1317x740",
+          "publishedAt": "2026-12-25T20:42:54Z",
+          "description": "Puget Sound Energy warned customers Friday to prepare for another round of potentially prolonged power outages as crews continued repairing damage from Sunday's snowstorm.",
           "place": {
-            "id": "country:germany",
-            "name": "Germany",
-            "kind": "country",
-            "country": "",
-            "lat": 50.962,
-            "lon": 9.678
-          }
-        },
-        {
-          "id": "https://www.sarugbymag.co.za/watch-rassie-hands-out-r5-2-million/",
-          "title": "Watch: Rassie hands out R650,000",
-          "url": "https://www.sarugbymag.co.za/watch-rassie-hands-out-r5-2-million/",
-          "source": "SA Rugby magazine",
-          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Rassie-Erasmus-grants.jpg",
-          "publishedAt": "2026-12-25T15:29:39Z",
-          "description": "Rassie Erasmus announces grants of R650,000 each for seven grassroots rugby programmes and Boikanyo, which provides wheelchairs for children with cerebral palsy."
-        },
-        {
-          "id": "https://www.cyclingnews.com/races/superprestige-heuseden-zolder-2026/elite-men/results/",
-          "title": "Superprestige Heusden-Zolder: Joran Wyseure extends overall series lead with Christmas Day victory in elite men's race",
-          "url": "https://www.cyclingnews.com/races/superprestige-heuseden-zolder-2026/elite-men/results/",
-          "source": "Cyclingnews",
-          "image": "https://cdn.mos.cms.futurecdn.net/yyTXVTygXpaGfDaeUc9NHf-2500-80.jpg",
-          "publishedAt": "2026-12-25T15:29:21Z",
-          "description": "Yordi Corus takes second, Filipe Orts third"
-        },
-        {
-          "id": "https://www.toffeeweb.com/season/26-27/news/everton-vs-sunderland-match-preview-and-team-news/",
-          "title": "Match preview and team news",
-          "url": "https://www.toffeeweb.com/season/26-27/news/everton-vs-sunderland-match-preview-and-team-news/",
-          "source": "ToffeeWeb",
-          "image": "https://cdn.toffeeweb.com/wp-content/uploads/2026/12/nottingham-forest-fc-v-everton-premier-league-2026-27-4-1024x744.jpg",
-          "publishedAt": "2026-12-25T15:28:05Z",
-          "description": "Everton host Sunderland at Hill Dickinson Stadium on Boxing Day, with huge improvement required on recent performances."
-        },
-        {
-          "id": "https://www.goal.com/en/news/live-stream-online-tv-where-to-watch-fulham-v-brighton--hove-albion/bltac047ad66bcf2c9f",
-          "title": "Fulham vs Brighton: Where to Watch, Live Stream, TV Channel and Kick-off Time",
-          "url": "https://www.goal.com/en/news/live-stream-online-tv-where-to-watch-fulham-v-brighton--hove-albion/bltac047ad66bcf2c9f",
-          "source": "Goal.com",
-          "image": "https://assets.goal.com/images/v3/vLI4BCGPSwNTtvuqGKsvG_DESKTOP/image.jpg",
-          "publishedAt": "2026-12-25T15:25:25Z",
-          "description": "Find out where to watch Fulham vs Brighton in the Premier League at Craven Cottage, including live stream and TV channel options, team news, form guide and head-to-head record."
-        }
-      ],
-      "fetchedAt": 1798256753087
-    },
-    "entertainment": {
-      "stories": [
-        {
-          "id": "https://www.hollywoodreporter.com/tv/tv-features/how-the-grinch-stole-christmas-tv-special-60th-anniversary-1236781434/",
-          "title": "Inside How the Grinch Stole Christmas' TV Special for 60th Anniversary",
-          "url": "https://www.hollywoodreporter.com/tv/tv-features/how-the-grinch-stole-christmas-tv-special-60th-anniversary-1236781434/",
-          "source": "The Hollywood Reporter",
-          "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GrinchColumnArt.jpg?w=1440&h=810&crop=1",
-          "publishedAt": "2026-12-25T15:45:32Z",
-          "description": "For How the Grinch Stole Christmas' 60th anniversary, Seuss Enterprises, Chuck Jones Companies, Sara Karloff and Universal Parks talk Grinch's impact."
-        },
-        {
-          "id": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/nicholas-hoult-honors-clint-eastwood-153648350.html",
-          "title": "Nicholas Hoult Honors Clint Eastwood with Touching Behind-the-Scenes Photos from the Late Director’s Final Film",
-          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/nicholas-hoult-honors-clint-eastwood-153648350.html",
-          "source": "Yahoo",
-          "image": "https://s.yimg.com/lo/mysterio/api/00af77e08f9723f5e1f7d4f3a69671a03702f312904d0e9ffafe7b542c4c6a0f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F861fab1d7f7ca7718637b0a0cb8dc840.jpg",
-          "publishedAt": "2026-12-25T15:36:48Z",
-          "description": "“How lucky was I to share time with you,” Hoult wrote on Instagram, honoring Eastwood, who died at 96 on Dec. 22, after starring in ‘Juror #2’"
-        },
-        {
-          "id": "https://furansujapon.com/en/firefly-wedding-season-2/",
-          "title": "Release Date and Trailer",
-          "url": "https://furansujapon.com/en/firefly-wedding-season-2/",
-          "source": "FuransuJapon",
-          "image": "https://furansujapon.com/wp-content/uploads/2026/12/noces-des-lucioles-saison-2-satoko-shinpei.jpg",
-          "publishedAt": "2026-12-25T15:36:35Z",
-          "description": "Firefly Wedding Season 2 is coming in 2027. Watch the trailer and get the release window, plot, cast, manga details and where to watch it."
-        },
-        {
-          "id": "https://www.koreaboo.com/news/charismatic-actress-drastically-changed-visuals-spark-heated-debate/",
-          "title": "Makeup VS Cosmetic Procedure",
-          "url": "https://www.koreaboo.com/news/charismatic-actress-drastically-changed-visuals-spark-heated-debate/",
-          "source": "Koreaboo",
-          "image": "https://image.koreaboo.com/2026/12/Oh-Na-Ra-FI.jpg",
-          "publishedAt": "2026-12-25T15:36:16Z",
-          "description": "A charismatic actress is drawing attention by presenting a noticeably different visuals in just over a month, sparking debate on whether the difference is simply due to makeup or from…"
-        },
-        {
-          "id": "https://www.buzzfeed.com/hanifahrahman/actors-directors-caught-off-guard-fs-fs",
-          "title": "Times Actors Were Caught By Surprise",
-          "url": "https://www.buzzfeed.com/hanifahrahman/actors-directors-caught-off-guard-fs-fs",
-          "source": "BuzzFeed",
-          "image": "https://img.buzzfeed.com/buzzfeed-static/static/2022-10/18/17/enhanced/23c274a1df74/original-936-1666112755-14.jpg?crop=1246:652;0,178%26downsize=1250:*",
-          "publishedAt": "2026-12-25T15:34:01Z",
-          "description": "Discover the real, unscripted reactions behind your favorite movie moments, when directors kept actors in the dark and the shocked looks on screen were genuine."
-        },
-        {
-          "id": "https://www.independent.co.uk/news/uk/home-news/kings-speech-2026-full-text-b3108417.html",
-          "title": "The King’s Speech: Read Charles’s 2026 Christmas message in full",
-          "url": "https://www.independent.co.uk/news/uk/home-news/kings-speech-2026-full-text-b3108417.html",
-          "source": "The Independent",
-          "image": "https://static.independent.co.uk/2026/12/24/10/2310650569..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-          "publishedAt": "2026-12-25T15:34:00Z",
-          "description": "In his fifth annual Christmas broadcast, Charles spoke of the power of technology and the teachings of the Bible"
-        },
-        {
-          "id": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
-          "title": "Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
-          "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
-          "source": "The Guardian",
-          "image": "https://i.guim.co.uk/img/media/188b298e7c5b9059cee0867c204e5dc6f5a4c7d9/115_0_2391_1913/master/2391.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9140e69c5f0a68ec3733c34fdedbee4f",
-          "publishedAt": "2026-12-25T15:32:00Z",
-          "description": "Group’s hit song tops festive singles chart on 10th anniversary of George Michael’s death",
-          "place": {
-            "id": "country:united-kingdom",
-            "name": "United Kingdom",
-            "kind": "country",
-            "country": "",
-            "lat": 54.403,
-            "lon": -2.116
-          }
-        },
-        {
-          "id": "https://www.tmz.com/2026/12/25/jodie-turner-smith-says-drug-nonconsensual-sex-lawsuit-has-nothing-to-do-with-her/",
-          "title": "Jodie Turner-Smith Says Drug And Nonconsensual Sex Lawsuit Are Legally Defective",
-          "url": "https://www.tmz.com/2026/12/25/jodie-turner-smith-says-drug-nonconsensual-sex-lawsuit-has-nothing-to-do-with-her/",
-          "source": "TMZ",
-          "image": "https://imagez.tmz.com/image/ba/16by9/2026/12/25/baf759e073674c64b4c84a2175260fd6_xl.jpg",
-          "publishedAt": "2026-12-25T15:27:45Z",
-          "description": "Jodie Turner-Smith is hitting back at three Jane Does who named her and her brother in a lawsuit with claims of illegal drug use and nonconsensual sex — and she’s now arguing the claims against her are legally defective."
-        },
-        {
-          "id": "https://openthemagazine.com/entertainment/shah-rukh-khans-king-may-lose-17-minutes-can-bollywood-change-a-movie-after-you-have-paid-to-watch-it",
-          "title": "Can Bollywood Change a Movie After Release? Shah Rukh Khan's 'King' Faces 17-Minute Cut",
-          "url": "https://openthemagazine.com/entertainment/shah-rukh-khans-king-may-lose-17-minutes-can-bollywood-change-a-movie-after-you-have-paid-to-watch-it",
-          "source": "Open Magazine",
-          "image": "https://media.openthemagazine.com/openthemagazine/2026-12-25/2o074fqz/20261224480L.jpg?w=1200&ar=40:21&auto=format,compress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-          "publishedAt": "2026-12-25T15:23:32Z",
-          "description": "Discover the controversy surrounding Shah Rukh Khan's latest film, 'King,' as the director considers cutting 17 minutes post-release. Explore the implications for Bollywood and what your cinema ticket truly guarantees."
-        },
-        {
-          "id": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
-          "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
-          "source": "The Guardian",
-          "image": "https://i.guim.co.uk/img/media/ad40eba8098c56bf2ac875480e9d25d1185988a8/508_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fe8ea7e397a19434a010fd5d1371eb3b",
-          "publishedAt": "2026-12-25T15:23:00Z",
-          "description": "Charles says AI has potential for ‘tremendous good and also great harm’ in first seasonal broadcast recorded at Highgrove House"
-        },
-        {
-          "id": "https://www.bbc.com/news/articles/cqy778zkn448o",
-          "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
-          "url": "https://www.bbc.com/news/articles/cqy778zkn448o",
-          "source": "BBC",
-          "image": "https://ichef.bbci.co.uk/news/1024/branded_news/bc0b/live/6bd393c0-fec0-11f1-b629-6b90790b66f4.jpg",
-          "publishedAt": "2026-12-25T15:19:36Z",
-          "description": "The festive classic tops the chart on the 10th anniversary of singer George Michael's death."
-        },
-        {
-          "id": "https://abcnews.com/GMA/Culture/king-charles-prince-william-kate-middleton-kids-step/story?id=139146490",
-          "title": "King Charles, Prince William, Kate Middleton and kids step out for Christmas service",
-          "url": "https://abcnews.com/GMA/Culture/king-charles-prince-william-kate-middleton-kids-step/story?id=139146490",
-          "source": "ABC News - Breaking News, Latest News and Videos",
-          "image": "https://i.abcnewsfe.com/a/c867c90e-9bae-49c6-9667-587f100edd11/GettyImages-2310730710_1798205847658_hpMain_16x9.jpg?w=1600",
-          "publishedAt": "2026-12-25T15:18:10Z",
-          "description": "Prince William and Kate, the Princess of Wales, and their three children joined King Charles III for the royal family's Christmas church service Friday.",
-          "place": {
-            "id": "region:wales",
-            "name": "Wales",
+            "id": "region:us-washington-state",
+            "name": "Washington",
             "kind": "region",
-            "country": "United Kingdom",
-            "lat": 52.3,
-            "lon": -3.7
+            "country": "United States",
+            "lat": 47.4,
+            "lon": -120.5
           }
         },
         {
-          "id": "https://screenrant.com/die-hard-christmas-movie-debate-christopher-nolan-verdict/",
-          "title": "Christopher Nolan Gives His Verdict On Whether Bruce Willis’ Die Hard Is A Christmas Movie",
-          "url": "https://screenrant.com/die-hard-christmas-movie-debate-christopher-nolan-verdict/",
-          "source": "ScreenRant",
-          "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/12/bruce-willis-as-john-mcclane-crawling-through-the-air-ducts-in-die-hard.jpg?w=1600&h=900&fit=crop",
-          "publishedAt": "2026-12-25T15:15:18Z",
-          "description": "Legendary filmmaker Christopher Nolan has weighed in on one of the biggest debates in cinema: whether or not Die Hard is a Christmas movie."
-        },
-        {
-          "id": "https://www.bbc.com/news/articles/c9m2201g30l7o",
-          "title": "Technology must never eclipse light of humanity",
-          "url": "https://www.bbc.com/news/articles/c9m2201g30l7o",
-          "source": "BBC",
-          "image": "https://ichef.bbci.co.uk/news/1024/branded_news/e398/live/00d95250-0076-11f2-857b-116d6e26972c.jpg",
-          "publishedAt": "2026-12-25T15:10:04Z",
-          "description": "This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home."
-        },
-        {
-          "id": "https://www.dailymail.com/news/article-16394059/Charles-Christmas-message-stark-warning-perils-AI.html",
-          "title": "Charles uses Christmas message to issue stark public warning on the perils of AI, declaring it is now an issue of 'man' versus 'machine'",
-          "url": "https://www.dailymail.com/news/article-16394059/Charles-Christmas-message-stark-warning-perils-AI.html",
-          "source": "Daily Mail",
-          "image": "https://i.dailymail.com/1s/2026/12/25/14/113279123-0-image-a-63_1798207670069.jpg",
-          "publishedAt": "2026-12-25T15:09:26Z",
-          "description": "Speaking in his annual Christmas broadcast to the nation, Charles cautioned that technology had the power 'both for tremendous good and also for great harm'."
-        },
-        {
-          "id": "https://www.theguardian.com/commentisfree/2026/dec/25/lucy-beaumont-channel-4-christmas-message-predatory-behaviour",
-          "title": "This year I spoke out about predatory behaviour - and discovered an army of people who care",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/25/lucy-beaumont-channel-4-christmas-message-predatory-behaviour",
-          "source": "The Guardian",
-          "image": "https://i.guim.co.uk/img/media/5885d493f2769a3536fec08e7b8139eb0add0aa7/904_0_6880_5504/master/6880.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=9ae9935ce909d42fc4d3c0e85c1b0c12",
-          "publishedAt": "2026-12-25T15:07:00Z",
-          "description": "I want to see workplaces where you can raise a concern – and be listened to. If someone trusts you with something difficult, help them, says comedian Lucy Beaumont"
-        },
-        {
-          "id": "https://nypost.com/2026/12/25/lifestyle/disney-parking-screw-up-gives-guests-an-eyeful-of-obscenity/",
-          "title": "Disney parking screw-up gives guests an eyeful of obscenity",
-          "url": "https://nypost.com/2026/12/25/lifestyle/disney-parking-screw-up-gives-guests-an-eyeful-of-obscenity/",
+          "id": "https://nypost.com/2026/12/25/us-news/inside-the-trumps-christmas-at-mar-a-lago-golf-glamour-and-grievances/",
+          "title": "Inside the Trumps’ Christmas at Mar-a-Lago: golf, glamour and grievances",
+          "url": "https://nypost.com/2026/12/25/us-news/inside-the-trumps-christmas-at-mar-a-lago-golf-glamour-and-grievances/",
           "source": "New York Post",
-          "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-hdz41tnvb-1798211047684.jpg?quality=75&strip=all&1798193127&w=1200",
-          "publishedAt": "2026-12-25T15:06:00Z",
-          "description": "Some Disney fans got a good laugh as they stepped foot on the profane parking spot space that read, “Guest F**k Up & Drop Off Only.” The terrible typo appeared after heavy rains created an foul faux pas."
+          "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153062119.jpg?quality=75&strip=all&w=1200",
+          "publishedAt": "2026-12-25T20:36:00Z",
+          "description": "Donald and Melania Trump spent Christmas at Mar-a-Lago, combining family traditions, golf, and a fiery holiday message on Truth Social."
         },
         {
-          "id": "https://www.cbc.ca/news/world/king-charles-christmas-message-2026-humanity-ai-9.7474207",
-          "title": "King Charles reflects on state of humanity amid rapid technological change, in holiday message",
-          "url": "https://www.cbc.ca/news/world/king-charles-christmas-message-2026-humanity-ai-9.7474207",
-          "source": "CBC",
-          "image": "https://i.cbc.ca/ais/4c5ef29c-e53f-4d6b-a68c-5a28f6eaedd3,1798139445915/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620",
-          "publishedAt": "2026-12-25T15:03:45Z",
-          "description": "King Charles has been known to embrace technology, but today he called on people to reconnect with their humanity and nature as part of his fifth holiday message."
+          "id": "https://www.kivitv.com/downtown-boise/intruder-shot-killed-by-boise-homeowner-after-entering-childs-room",
+          "title": "Intruder shot, killed by Boise homeowner after entering child's room",
+          "url": "https://www.kivitv.com/downtown-boise/intruder-shot-killed-by-boise-homeowner-after-entering-childs-room",
+          "source": "Idaho News 6",
+          "image": "https://ewscripps.brightspotcdn.com/dims4/default/1e81577/2147483647/strip/true/crop/1000x525+0+19/resize/1200x630!/quality/90/?url=https%3A%2F%2Fewscripps.brightspotcdn.com%2Fc0%2Fa5%2F00e2d9e54cd2b1a1247c294f23c6%2Fap19227835052937.jpg",
+          "publishedAt": "2026-12-25T20:30:26Z",
+          "description": "A suspect was shot and killed by a Boise homeowner after entering the home uninvited and making contact with a child inside."
         },
         {
-          "id": "https://www.nbcnews.com/world/united-kingdom/king-charles-christmas-message-private-home-highgrove-rcna616276",
-          "title": "King Charles delivers Christmas message from his home for the first time",
-          "url": "https://www.nbcnews.com/world/united-kingdom/king-charles-christmas-message-private-home-highgrove-rcna616276",
-          "source": "NBC News",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261224-king-charles-christmas-mb-1327-de4cdc.jpg",
-          "publishedAt": "2026-12-25T15:01:00Z",
-          "description": "King Charles III called for “selfless humanity” in the face of rapid technological progress as he delivered his annual Christmas message to the United Kingdom and the Commonwealth from his private residence for the first time.",
-          "place": {
-            "id": "country:united-kingdom",
-            "name": "United Kingdom",
-            "kind": "country",
-            "country": "",
-            "lat": 54.403,
-            "lon": -2.116
-          }
-        },
-        {
-          "id": "https://globalnews.ca/news/12204644/kings-christmas-message-focuses-on-shared-humanity-amid-scientific-change/",
-          "title": "King’s Christmas message focuses on shared humanity amid scientific change",
-          "url": "https://globalnews.ca/news/12204644/kings-christmas-message-focuses-on-shared-humanity-amid-scientific-change/",
-          "source": "Global News",
-          "image": "https://globalnews.ca/wp-content/uploads/2026/12/8e4add6822f8a1ffa4613538c61bc94ac32589eb8e8147d394a0e8a9e7e9d30b.jpg?quality=65&strip=all&w=720&h=379&crop=1",
-          "publishedAt": "2026-12-25T15:00:39Z",
-          "description": "Revolutionary technologies and the pace of change can cause us to 'lose sight of that which unites us,' the King says in his Christmas message."
-        }
-      ],
-      "fetchedAt": 1798256758269
-    },
-    "business": {
-      "stories": [
-        {
-          "id": "https://www.rnz.co.nz/news/business/3361171/retailers-pin-year-s-last-hopes-on-boxing-day-rush",
-          "title": "Retailers pin year's last hopes on Boxing Day rush",
-          "url": "https://www.rnz.co.nz/news/business/3361171/retailers-pin-year-s-last-hopes-on-boxing-day-rush",
-          "source": "RNZ",
-          "image": "https://media.rnztools.nz/rnz/image/upload/s--8PZLiuMz--/t_tohu-badge-facebook/f_auto/q_auto/4JVSSFB_Image_jfif",
-          "publishedAt": "2026-12-25T15:33:41Z",
-          "description": "It's the last chance of the year for retailers to rake in money amid subdued spending and a drop in pre-Christmas sales."
-        },
-        {
-          "id": "https://www.fool.com/investing/2026/12/25/should-nuscale-investors-worry-about-reverse-stock-split-2027/",
-          "title": "Should NuScale Investors Worry About a Reverse Split in 2027?",
-          "url": "https://www.fool.com/investing/2026/12/25/should-nuscale-investors-worry-about-reverse-stock-split-2027/",
-          "source": "The Motley Fool",
-          "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F27f81b5f23e2b2c28e8123d01bf16e75ad1370e6-1600x900.png&w=1200&op=resize",
-          "publishedAt": "2026-12-25T15:30:01Z",
-          "description": "NuScale's shares may be further from the reverse-split danger zone than they look."
-        },
-        {
-          "id": "https://www.kucoin.com/news/flash/2026-dat-companies-shift-strategy-amid-market-downturn",
-          "title": "2026 DAT Companies Shift Strategy Amid Market Downturn",
-          "url": "https://www.kucoin.com/news/flash/2026-dat-companies-shift-strategy-amid-market-downturn",
-          "source": "KuCoin",
-          "image": "https://assets.staticimg.com/@kudos/runtime/2.0.6/assets/og-ea52b6f9440e857c.jpg",
-          "publishedAt": "2026-12-25T15:24:32Z",
-          "description": "Odaily Planet Daily report: Looking back at the development of Digital Asset Treasury (DAT) companies in 2026, although publicly traded companies continued to a"
-        },
-        {
-          "id": "https://peradaban.id/en/filets-north-myrtle-beach-relocation",
-          "title": "Filets Plans January Opening at New North Myrtle Beach Site",
-          "url": "https://peradaban.id/en/filets-north-myrtle-beach-relocation",
-          "source": "Peradaban.id",
-          "image": "https://cdn.peradaban.id/media/images/2026/12/shFYyRx0EI.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
-          "publishedAt": "2026-12-25T15:17:24Z",
-          "description": "Filets plans to reopen in North Myrtle Beach in mid-to-late January after relocating from Little River to a renovated waterfront property."
-        },
-        {
-          "id": "https://ca.style.yahoo.com/amazon-just-dropped-100s-of-new-boxing-day-deals-20-best-markdowns-to-shop-in-canada--save-up-to-73-on-apple-dyson-cuisinart-saxx-and-more-151019936.html",
-          "title": "Amazon just dropped 100s of new Boxing Day deals: 20 best markdowns to shop in Canada - save up to 73% on Apple, Dyson, Cuisinart, Saxx and more",
-          "url": "https://ca.style.yahoo.com/amazon-just-dropped-100s-of-new-boxing-day-deals-20-best-markdowns-to-shop-in-canada--save-up-to-73-on-apple-dyson-cuisinart-saxx-and-more-151019936.html",
-          "source": "Yahoo Lifestyle Canada",
-          "image": "https://s.yimg.com/lo/mysterio/api/ecf9135681302644f6e5abb0837906dc1782a24f29e692259604a14b81756d87/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fgifts-16_4379.png",
-          "publishedAt": "2026-12-25T15:10:19Z",
-          "description": "These Boxing Day deals are worth shopping now.",
-          "place": {
-            "id": "country:canada",
-            "name": "Canada",
-            "kind": "country",
-            "country": "",
-            "lat": 60.324,
-            "lon": -101.911
-          }
-        },
-        {
-          "id": "https://www.afp.com/en/china-vows-retaliate-against-us-chip-export-controls",
-          "title": "China vows to retaliate against US chip export controls",
-          "url": "https://www.afp.com/en/china-vows-retaliate-against-us-chip-export-controls",
-          "source": "AFP.com",
-          "image": "https://www.afp.com/sites/default/files/afp-stories/e560184a49732258f0616c3d63fa9ff5-0-hi.jpg",
-          "publishedAt": "2026-12-25T15:10:11Z",
-          "description": "China vowed on Friday to retaliate against new US restrictions on chip exports that President Donald Trump is preparing to sign into law, warning that their implementation would...",
-          "place": {
-            "id": "country:china",
-            "name": "China",
-            "kind": "country",
-            "country": "",
-            "lat": 32.498,
-            "lon": 106.337
-          }
-        },
-        {
-          "id": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-drops-strong-verdict-150700856.html",
-          "title": "Morgan Stanley drops strong verdict on SpaceX stock after milestone",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-drops-strong-verdict-150700856.html",
-          "source": "Yahoo Finance",
-          "image": "https://s.yimg.com/lo/mysterio/api/1fb2845c140b73dd80004a916bcf613aa097bb2dc1cab5a08c65302702b70491/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2F02862e13623d3df8ce00abc26173e898.jpg",
-          "publishedAt": "2026-12-25T15:07:00Z",
-          "description": "One sobering reality check greets SpaceX after history."
-        },
-        {
-          "id": "https://viewfromthewing.com/american-airlines-pilot-was-offered-an-empty-row-away-from-a-screaming-toddler-he-stayed-to-hold-her-baby-brother-instead/",
-          "title": "American Airlines Pilot Was Offered An Empty Row Away From A Screaming Toddler - He Stayed To Hold Her Baby Brother Instead",
-          "url": "https://viewfromthewing.com/american-airlines-pilot-was-offered-an-empty-row-away-from-a-screaming-toddler-he-stayed-to-hold-her-baby-brother-instead/",
-          "source": "View from the Wing",
-          "image": "https://viewfromthewing.com/wp-content/uploads/2026/12/American-Airlines-Pilot-Holding-Baby-1200x675.jpg",
-          "publishedAt": "2026-12-25T15:04:18Z",
-          "description": "After seven hours of delays, a mother traveling alone with two children was down to two diapers and a nearly dead phone. The off duty captain sitting beside her had a chance to get some sleep. He had a better idea.",
-          "place": {
-            "id": "country:united-states",
-            "name": "United States",
-            "kind": "country",
-            "country": "",
-            "lat": 39.538,
-            "lon": -97.483
-          }
-        },
-        {
-          "id": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill",
-          "title": "Supply chain ‘chaos’: China warns US against signing export bill",
-          "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill",
+          "id": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027",
+          "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+          "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027",
           "source": "Al Jazeera",
-          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2e860c8a37-1798211084.jpg?resize=1920%2C1440",
-          "publishedAt": "2026-12-25T15:02:45Z",
-          "description": "Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2de5ac44b5d-1798170028.jpg?resize=1920%2C1440",
+          "publishedAt": "2026-12-25T20:26:05Z",
+          "description": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
+          "place": {
+            "id": "country:iran",
+            "name": "Iran",
+            "kind": "country",
+            "country": "",
+            "lat": 32.166,
+            "lon": 54.931
+          }
+        },
+        {
+          "id": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+          "title": "New York governor extends moratorium on datacenters until end of 2027",
+          "url": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+          "source": "The Guardian",
+          "image": "https://i.guim.co.uk/img/media/d075f6ec4ac32fe63ebd63d523fe26de5dda1b7e/294_0_6307_5045/master/6307.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=91adb12b839df3901aa09b6ad80a5c37",
+          "publishedAt": "2026-12-25T20:14:00Z",
+          "description": "Kathy Hochul hails ‘nation’s strongest safeguards’ against datacenters but critics say pause does not go far enough",
+          "place": {
+            "id": "region:us-new-york-state",
+            "name": "New York",
+            "kind": "region",
+            "country": "United States",
+            "lat": 43,
+            "lon": -75.5
+          }
+        },
+        {
+          "id": "https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting",
+          "title": "‘Kept in the dark’: family of woman shot dead by Oregon police demand answers",
+          "url": "https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting",
+          "source": "The Guardian",
+          "image": "https://i.guim.co.uk/img/media/f4c6abe204a85016df59a803d74bfc353e054666/707_476_3464_2771/master/3464.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ff987322fee5bbbc83b7c740cbcc4a77",
+          "publishedAt": "2026-12-25T19:17:00Z",
+          "description": "Relatives say police have not been forthcoming about why unnamed officer shot and killed Katie Timmerman, 26",
+          "place": {
+            "id": "region:us-oregon",
+            "name": "Oregon",
+            "kind": "region",
+            "country": "United States",
+            "lat": 43.9,
+            "lon": -120.6
+          }
+        },
+        {
+          "id": "https://www.boston25news.com/news/local/town-by-town-reports-how-much-rain-fell-massachusetts-during-christmas-storm/XOZ2CYLGGJHE7CXEAJLG4CNZIM/",
+          "title": "Town-by-town reports: How much rain fell in Massachusetts during Christmas storm?",
+          "url": "https://www.boston25news.com/news/local/town-by-town-reports-how-much-rain-fell-massachusetts-during-christmas-storm/XOZ2CYLGGJHE7CXEAJLG4CNZIM/",
+          "source": "Boston 25 News",
+          "image": "https://cmg-cmg-tv-10020-prod.cdn.arcpublishing.com/resizer/v2/https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fcmg%2FOKR2HR7XCVDGFOGDOHGJIB45LQ.jpeg?auth=a134b537dce4840d1fe5b56d2187081a270c658ab246a4a399ebab6dfbe98667&width=1200&height=630&smart=true",
+          "publishedAt": "2026-12-25T19:03:55Z",
+          "description": "The Christmas storm brought plenty of rain to Massachusetts! See how much fell in your community.",
+          "place": {
+            "id": "region:us-massachusetts",
+            "name": "Massachusetts",
+            "kind": "region",
+            "country": "United States",
+            "lat": 42.3,
+            "lon": -71.8
+          }
+        },
+        {
+          "id": "https://nypost.com/2026/12/25/us-news/man-struck-and-killed-by-f-train/",
+          "title": "Man struck and killed by F train",
+          "url": "https://nypost.com/2026/12/25/us-news/man-struck-and-killed-by-f-train/",
+          "source": "New York Post",
+          "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153062086.jpg?quality=75&strip=all&w=1200",
+          "publishedAt": "2026-12-25T18:50:00Z",
+          "description": "A man was fatally struck by an uptown F train at Manhattan's 14th Street station on Christmas morning, according to the NYPD.",
+          "place": {
+            "id": "city:united-states-new-york",
+            "name": "New York",
+            "kind": "city",
+            "country": "United States",
+            "lat": 40.752,
+            "lon": -73.982
+          }
+        },
+        {
+          "id": "https://www.newser.com/story/402290/victims-family-sues-mother-of-alleged-school-shooter.html",
+          "title": "Victim's Family Sues Mother of Alleged School Shooter",
+          "url": "https://www.newser.com/story/402290/victims-family-sues-mother-of-alleged-school-shooter.html",
+          "source": "Newser",
+          "image": "https://cdn.newser.com/image/1732655-12-20261225131703.jpeg",
+          "publishedAt": "2026-12-25T18:47:00Z",
+          "description": "A family in Oregon is trying to hold the parent of an alleged school shooter financially responsible. The parents of 7-year-old Saylor Graham-Poarch, who survived an October...",
+          "place": {
+            "id": "region:us-oregon",
+            "name": "Oregon",
+            "kind": "region",
+            "country": "United States",
+            "lat": 43.9,
+            "lon": -120.6
+          }
+        },
+        {
+          "id": "https://www.nbcnews.com/politics/donald-trump/president-posts-christmas-message-focused-crime-immigration-midterms-rcna616410",
+          "title": "Trump posts Christmas message focused on crime, immigration, midterm elections",
+          "url": "https://www.nbcnews.com/politics/donald-trump/president-posts-christmas-message-focused-crime-immigration-midterms-rcna616410",
+          "source": "NBC News",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261225-donald-trump-vl-1245p-3b5f4b.jpg",
+          "publishedAt": "2026-12-25T18:31:56Z",
+          "description": "In a lengthy post pinned atop his Truth Social account, Trump maintained Republicans would not have suffered such heavy midterm losses if he had been on the ballot."
+        }
+      ],
+      "fetchedAt": 1798281775310
+    },
+    "international": {
+      "stories": [
+        {
+          "id": "https://ua.news/en/dovkolo-svitu/rosiia-finansuie-antiabortni-kampaniyi-na-tli-padinnia-narodzhuvanosti-deutsche-welle",
+          "title": "Russia funds anti-abortion campaigns amid falling birth rate - DW",
+          "url": "https://ua.news/en/dovkolo-svitu/rosiia-finansuie-antiabortni-kampaniyi-na-tli-padinnia-narodzhuvanosti-deutsche-welle",
+          "source": "UA.NEWS",
+          "image": "https://cdn-cabinet.ua.news/uploads/images/russia_funds_anti_abortion_projects_amid_1798238261916.webp",
+          "publishedAt": "2026-12-25T22:42:09Z",
+          "description": "Russia is reportedly funding anti-abortion campaigns and support initiatives amid what a demographer says is the country’s lowest birth rate in more than 200 years.",
+          "place": {
+            "id": "country:russia",
+            "name": "Russia",
+            "kind": "country",
+            "country": "",
+            "lat": 58.249,
+            "lon": 44.686
+          }
+        },
+        {
+          "id": "https://www.cbsnews.com/news/ukrainian-mother-kyiv-christmas-russian-strikes/",
+          "title": "Ukrainian mother determined to keep Christmas spirit alive despite war with Russia: \"They can't break us\"",
+          "url": "https://www.cbsnews.com/news/ukrainian-mother-kyiv-christmas-russian-strikes/",
+          "source": "CBS News",
+          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/00f216fb-704e-46cd-809a-80635d1d47d4/thumbnail/1200x630/441691b2fa80a90b0d37c9c0b4c63d08/ukraine-xmas-promo.jpg",
+          "publishedAt": "2026-12-25T22:35:00Z",
+          "description": "\"There is no light here,\" Natalia Antonenko said as wartime power outages plagued Kyiv. But she did not give up hope of a bright Christmas for her children.",
+          "place": {
+            "id": "country:russia",
+            "name": "Russia",
+            "kind": "country",
+            "country": "",
+            "lat": 58.249,
+            "lon": 44.686
+          }
+        },
+        {
+          "id": "https://militarywatchmagazine.com/article/china-first-russian-jet-aircraft-10yrs-il78",
+          "title": "China Buys Its First Russian Jet Aircraft in Over 10 Years with Large Order For Il-78 Tankers",
+          "url": "https://militarywatchmagazine.com/article/china-first-russian-jet-aircraft-10yrs-il78",
+          "source": "Military Watch Magazine",
+          "image": "https://militarywatchmagazine.com/storage/media/0026/26216/conversions/IMG_6707-copy-og.jpg",
+          "publishedAt": "2026-12-25T22:22:00Z",
+          "description": "The Chinese People’s Liberation Army Air Force has been confirmed as the client for newly produced Russian Il-78MK-90A aerial refuelling aircraft with the first aircraft expected to arrive in 2027. T…",
           "place": {
             "id": "country:china",
             "name": "China",
@@ -1047,44 +360,124 @@
           }
         },
         {
-          "id": "https://leadership.ng/lagos-state-tightens-electricity-market-regulations-for-improved-service-delivery/",
-          "title": "Lagos State Tightens Electricity Market Regulations For Improved Service Delivery",
-          "url": "https://leadership.ng/lagos-state-tightens-electricity-market-regulations-for-improved-service-delivery/",
-          "source": "LEADERSHIP Newspapers",
-          "image": "https://leadership.ng/wp-content/uploads/2026/12/LASERC-2025.png",
-          "publishedAt": "2026-12-25T15:01:16Z",
-          "description": "Lagos State Tightens Electricity Market Regulations For Improved Service Delivery",
+          "id": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake",
+          "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+          "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake",
+          "source": "Al Jazeera",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2e6f1e4f3b0-1798205214.jpg?resize=1920%2C1440",
+          "publishedAt": "2026-12-25T22:19:48Z",
+          "description": "Iran’s spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
           "place": {
-            "id": "city:nigeria-lagos",
-            "name": "Lagos",
-            "kind": "city",
-            "country": "Nigeria",
-            "lat": 6.445,
-            "lon": 3.39
+            "id": "country:iran",
+            "name": "Iran",
+            "kind": "country",
+            "country": "",
+            "lat": 32.166,
+            "lon": 54.931
           }
-        }
-      ],
-      "fetchedAt": 1798256760859
-    },
-    "scihealth": {
-      "stories": [
-        {
-          "id": "https://finance.biggo.com/news/a234f696-8d8a-4810-b476-cd9294a0362b",
-          "title": "Day From Earth, Resumes Science Data — BigGo Finance",
-          "url": "https://finance.biggo.com/news/a234f696-8d8a-4810-b476-cd9294a0362b",
-          "source": "BigGo Finance",
-          "image": "https://img.biggo.com/aYvIgO8hygPIxoEHIAXfu-YpHdABm2E-nDpxFQV87F8/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2EyMzRmNjk2LThkOGEtNDgxMC1iNDc2LWNkOTI5NGEwMzYyYl8xNzk4MjEzMTU1X2RlZmF1bHQuanBn.jpg",
-          "publishedAt": "2026-12-25T15:35:00Z",
-          "description": "Voyager 1 became the first human-made object to reach one light-day from Earth on November 18, 2025, sitting about 16.13 billion miles away by…"
         },
         {
-          "id": "https://a-z-animals.com/articles/routine-surveillance-found-two-wild-beavers-dead-at-separate-spots-in-southwest-england-then-the-lab-tests-on-their-lesions-came-back/",
-          "title": "Routine surveillance found two wild beavers dead at separate spots in southwest England. Then the lab tests on their lesions came back",
-          "url": "https://a-z-animals.com/articles/routine-surveillance-found-two-wild-beavers-dead-at-separate-spots-in-southwest-england-then-the-lab-tests-on-their-lesions-came-back/",
-          "source": "A-Z Animals",
-          "image": "https://a-z-animals.com/media/2022/02/Eurasian-beaver.jpg",
-          "publishedAt": "2026-12-25T15:34:00Z",
-          "description": "TB bacteria have been found in two beavers in the UK. We examine how this finding is being managed against the backdrop of beaver releases.",
+          "id": "https://www.trend.az/world/4261734.html",
+          "title": "At least 30 people die from unknown illness in DR Congo",
+          "url": "https://www.trend.az/world/4261734.html",
+          "source": "Trend News Agency",
+          "image": "https://www.trend.az/media/2026/07/25/ebola.jpg",
+          "publishedAt": "2026-12-25T22:15:00Z",
+          "description": "BAKU, Azerbaijan, December 26. At least 30 people have died from an unknown illness over the past month in Tshopo Province in the Democratic Republic of the Congo (DRC), the country's Ministry of…",
+          "place": {
+            "id": "country:dr-congo",
+            "name": "DR Congo",
+            "kind": "country",
+            "country": "",
+            "lat": -1.858,
+            "lon": 23.459
+          }
+        },
+        {
+          "id": "https://www.jpost.com/israel-news/article-919374",
+          "title": "Police to deploy 2,000 officers at Saturday's right-wing protest in Tel Aviv",
+          "url": "https://www.jpost.com/israel-news/article-919374",
+          "source": "The Jerusalem Post",
+          "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752369",
+          "publishedAt": "2026-12-25T22:13:21Z",
+          "description": "\"It cannot be, and it is inconceivable, that we will end every week with 45 wounded officers,\" a senior police officer said ahead of Saturday night's protest",
+          "place": {
+            "id": "city:israel-tel-aviv",
+            "name": "Tel Aviv",
+            "kind": "city",
+            "country": "Israel",
+            "lat": 32.082,
+            "lon": 34.768
+          }
+        },
+        {
+          "id": "https://punchng.com/russia-ukraine-christmas-truce-ends-after-48-hours/",
+          "title": "Ukraine Christmas truce ends after 48 hours",
+          "url": "https://punchng.com/russia-ukraine-christmas-truce-ends-after-48-hours/",
+          "source": "Punch Newspapers",
+          "image": "https://cdn.punchng.com/wp-content/uploads/2026/03/19103118/AFP__20260310__A2NB7CW__v1__MidRes__RussiaUkraineConflictPolitics-1200x630.jpg",
+          "publishedAt": "2026-12-25T22:09:06Z",
+          "description": "The 48-hour Russia-Ukraine Christmas truce ended Friday at 2101 GMT, with both sides alleging violations and two more ceasefires due within a fortnight.",
+          "place": {
+            "id": "country:ukraine",
+            "name": "Ukraine",
+            "kind": "country",
+            "country": "",
+            "lat": 49.725,
+            "lon": 32.141
+          }
+        },
+        {
+          "id": "https://nypost.com/2026/12/25/world-news/irgc-vies-for-control-of-iran-through-puppet-supreme-leader-experts-say/",
+          "title": "IRGC vies for control of Iran through puppet supreme leader, experts say",
+          "url": "https://nypost.com/2026/12/25/world-news/irgc-vies-for-control-of-iran-through-puppet-supreme-leader-experts-say/",
+          "source": "New York Post",
+          "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152169906.jpg?quality=75&strip=all&w=1200",
+          "publishedAt": "2026-12-25T22:06:00Z",
+          "description": "Iran is purportedly under the control of six men who serve supreme leader Mojtaba Khamenei, but his absence from the public makes it clear that it's the Islamic Revolutionary Guard Corps (IRGC) who's really in charge, experts told The Post.",
+          "place": {
+            "id": "country:iran",
+            "name": "Iran",
+            "kind": "country",
+            "country": "",
+            "lat": 32.166,
+            "lon": 54.931
+          }
+        },
+        {
+          "id": "https://tvbrics.com/en/news/tourism-in-2027-what-new-challenges-await-industry/",
+          "title": "Tourism in 2027: key challenges and sustainable development in BRICS countries",
+          "url": "https://tvbrics.com/en/news/tourism-in-2027-what-new-challenges-await-industry/",
+          "source": "TV BRICS",
+          "image": "https://tvbrics.com/upload/resize_cache/iblock/01b/300_300_1/6uija4zkbns7ms2qortf553phoyr2wj8.jpg",
+          "publishedAt": "2026-12-25T22:02:04Z",
+          "description": "Overtourism, climate change and economic resilience are reshaping global tourism. Discover how BRICS countries are adapting to new challenges ahead of the UN International Year of Sustainable and Resilient Tourism 2027."
+        },
+        {
+          "id": "https://www.asahi.com/ajw/articles/17025116",
+          "title": "Imperial artifact museum in Tokyo reopens after renovations",
+          "url": "https://www.asahi.com/ajw/articles/17025116",
+          "source": "朝日新聞",
+          "image": "https://p.potaufeu.asahi.com/f299-p/picture/31712674/ad95ce749d74b7e680a765d1132041b5.jpg",
+          "publishedAt": "2026-12-25T22:00:00Z",
+          "description": "Serving as a new sightseeing base to the Imperial Palace, the Museum of the Imperial Collections, Sannomaru Shozokan, which houses art and artifacts closely associated with the imperial family, recently fully reopened after renovations.",
+          "place": {
+            "id": "city:japan-tokyo",
+            "name": "Tokyo",
+            "kind": "city",
+            "country": "Japan",
+            "lat": 35.687,
+            "lon": 139.749
+          }
+        },
+        {
+          "id": "https://www.spokesman.com/stories/2026/dec/25/king-charles-warns-ai-must-not-eclipse-humanity-in/",
+          "title": "King Charles warns AI must not eclipse humanity in Christmas message",
+          "url": "https://www.spokesman.com/stories/2026/dec/25/king-charles-warns-ai-must-not-eclipse-humanity-in/",
+          "source": "The Spokesman-Review",
+          "image": "https://thumb.spokesman.com/WLwut8OnttpoS5zej3LG8b5MQ1M=/2400x1260/smart/media.spokesman.com/photos/2026/12/25/6b2ee5fb60378.hires.jpg",
+          "publishedAt": "2026-12-25T21:54:10Z",
+          "description": "SANDRINGHAM, England – Britain’s King Charles used his annual Christmas message on Friday to deliver another warning about the rise of artificial intelligence, saying the “white heat of technology” should never be allowed to burn brighter than the light of humanity.",
           "place": {
             "id": "region:england",
             "name": "England",
@@ -1095,22 +488,47 @@
           }
         },
         {
-          "id": "https://digg.com/science/nsvmijy0",
-          "title": "Hubble spots signs of a star snacking on its planet’s atmosphere",
-          "url": "https://digg.com/science/nsvmijy0",
-          "source": "Digg",
-          "image": "https://digg.com/science/nsvmijy0/opengraph-image?d05e320490a96d63",
-          "publishedAt": "2026-12-25T15:30:19Z",
-          "description": "Hydrogen is racing toward DS Tuc A, and researchers suspect the star's magnetic field is channeling its planet's escaping atmosphere."
+          "id": "https://newsinfo.inquirer.net/2363555/manila-prelate-tackles-ai-and-how-it-lures-the-lonely",
+          "title": "Manila prelate tackles AI and how it lures the lonely",
+          "url": "https://newsinfo.inquirer.net/2363555/manila-prelate-tackles-ai-and-how-it-lures-the-lonely",
+          "source": "Inquirer.net",
+          "image": "https://newsinfo.inquirer.net/files/2026/12/20251119NJO-224.jpg",
+          "publishedAt": "2026-12-25T21:45:00Z",
+          "description": "AI cannot offer the warmth of someone who stays beside family members or friends in moments of loneliness, said Cardinal Jose Advincula.",
+          "place": {
+            "id": "city:philippines-manila",
+            "name": "Manila",
+            "kind": "city",
+            "country": "Philippines",
+            "lat": 14.606,
+            "lon": 120.98
+          }
         },
         {
-          "id": "https://www.thenews.com.pk/latest/1429039-millions-affected-by-brain-nerve-conditions-as-study-reveals-shocking-numbers",
-          "title": "Millions affected by brain, nerve conditions as study reveals shocking numbers",
-          "url": "https://www.thenews.com.pk/latest/1429039-millions-affected-by-brain-nerve-conditions-as-study-reveals-shocking-numbers",
-          "source": "The News International",
-          "image": "https://www.thenews.com.pk/assets/uploads/2026-12-25/1429039_081708_updates.jpg",
-          "publishedAt": "2026-12-25T15:17:00Z",
-          "description": "A new study has displayed concerning numbers regarding the number of people in the United States living with a problem that affects the brain or nerves.It was found that over 180 million Americans...",
+          "id": "https://www.legit.ng/world/asia/1748702-uaes-expected-eid-al-fitr-eid-al-adha-2027-holiday-dates/",
+          "title": "UAE's Expected Eid Al Fitr and Eid Al Adha 2027 Holiday Dates Emerge",
+          "url": "https://www.legit.ng/world/asia/1748702-uaes-expected-eid-al-fitr-eid-al-adha-2027-holiday-dates/",
+          "source": "Legit.ng",
+          "image": "https://cdn.legit.ng/images/1200x675/df500bd19dab7494.jpeg?v=1",
+          "publishedAt": "2026-12-25T21:44:19Z",
+          "description": "In the UAE, Eid Al Fitr 2027 could bring a six-day break starting 9 March, while Eid Al Adha falls on 15 to 18 May, and Eid Al Etihad falls on 2 and 3 December.",
+          "place": {
+            "id": "country:united-arab-emirates",
+            "name": "United Arab Emirates",
+            "kind": "country",
+            "country": "",
+            "lat": 23.466,
+            "lon": 54.547
+          }
+        },
+        {
+          "id": "https://www.cbc.ca/news/world/storms-united-states-travel-flights-holidays-9.7474853",
+          "title": "Winter storms in U.S. disrupt Christmas Day travel, with flight delays and road hazards",
+          "url": "https://www.cbc.ca/news/world/storms-united-states-travel-flights-holidays-9.7474853",
+          "source": "CBC",
+          "image": "https://i.cbc.ca/ais/efa565a0-52dd-4950-aca9-b4aecc4da8d0,1798214859923/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C118%2C2272%2C1278%29%3BResize%3D620",
+          "publishedAt": "2026-12-25T21:43:47Z",
+          "description": "Storms in the U.S. have forced hundreds of flight cancellations and disrupted holiday travel plans for thousands of travellers entering the holiday weekend, ensuring that the weather in the final week of 2026 wouldn't go quietly into the new year.",
           "place": {
             "id": "country:united-states",
             "name": "United States",
@@ -1121,188 +539,183 @@
           }
         },
         {
-          "id": "https://interestingengineering.com/space/voyager-twins-after-nearly-50-years",
-          "title": "day away from Earth while Voyager 2 isn't",
-          "url": "https://interestingengineering.com/space/voyager-twins-after-nearly-50-years",
-          "source": "Interesting Engineering",
-          "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Voyager-Mission.jpg",
-          "publishedAt": "2026-12-25T15:21:00Z",
-          "description": "Launched nearly five decades ago, the Voyager spacecrafts are first human-made objects to cross interstellar space. But where are they now?"
+          "id": "https://www.fijivillage.com/news/family-of-10-left-homeless-after-christmas-morning-fire-in-lautoka-4c28c1/",
+          "title": "Family of 10 left homeless after Christmas morning fire in Lautoka",
+          "url": "https://www.fijivillage.com/news/family-of-10-left-homeless-after-christmas-morning-fire-in-lautoka-4c28c1/",
+          "source": "Fijivillage",
+          "image": "https://www.fijivillage.com/news_images/20261226093838_media_6b2ed255514a07_65683064.jpg",
+          "publishedAt": "2026-12-25T21:37:58Z",
+          "description": "Family of 10 left homeless after Christmas morning fire in Lautoka"
         },
         {
-          "id": "https://oncodaily.com/radiotherapy/leptomeningeal-metastases",
-          "title": "Leptomeningeal Metastases: Integrating Radiotherapy with Molecularly Directed Therapies",
-          "url": "https://oncodaily.com/radiotherapy/leptomeningeal-metastases",
-          "source": "Oncodaily",
-          "image": "https://oncodaily.com/pub/uploads/2026/12/BEF5CB6B-C140-4131-9CA5-5485768DAD8C_L0_001_1798041024.427718_o_RT.webp",
-          "publishedAt": "2026-12-25T15:15:34Z",
-          "description": "Leptomeningeal Metastases: Integrating Radiotherapy with Molecularly Directed Therapies / Brain SRS, leptomeningeal metastases, Molecularly Directed"
+          "id": "https://www.unian.info/en/travel/vacations-in-2027-will-change-travelers-are-opting-for-new-t-7346",
+          "title": "Vacations in 2027 will change: travelers are opting for new trends instead of package tours",
+          "url": "https://www.unian.info/en/travel/vacations-in-2027-will-change-travelers-are-opting-for-new-t-7346",
+          "source": "www.unian.info",
+          "image": "https://images.unian.info/2026/12/thumb-files/1200x0/1798102541-5121.webp",
+          "publishedAt": "2026-12-25T21:37:00Z",
+          "description": "Travel trends for 2027 point to a shift in preferences: travelers are seeking unique experiences, such as “trip snacking” or trips to see a solar eclipse."
         },
         {
-          "id": "https://www.thebrighterside.news/post/jwst-finds-moons-and-magnetic-flares-around-young-planets-in-the-orion-nebula-cluster/",
-          "title": "JWST finds moons and magnetic flares around young planets in the Orion Nebula Cluster",
-          "url": "https://www.thebrighterside.news/post/jwst-finds-moons-and-magnetic-flares-around-young-planets-in-the-orion-nebula-cluster/",
-          "source": "The Brighter Side of News",
-          "image": "https://www.thebrighterside.news/uploads/2026/12/planetary-systems-main-1.png?auto=webp",
-          "publishedAt": "2026-12-25T15:07:00Z",
-          "description": "JWST monitored hundreds of young Orion objects, revealing planetary-mass worlds, flares, dusty dips and possible exomoons."
-        },
-        {
-          "id": "https://medicalxpress.com/news/2026-12-disrupted-tdp-protein-interactions-trigger.html",
-          "title": "Disrupted TDP-43 protein interactions trigger ALS-like changes in mice",
-          "url": "https://medicalxpress.com/news/2026-12-disrupted-tdp-protein-interactions-trigger.html",
-          "source": "Medical Xpress",
-          "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/disrupted-tdp-43-prote.jpg",
-          "publishedAt": "2026-12-25T15:10:01Z",
-          "description": "Neurodegenerative conditions, disorders that cause the progressive deterioration and loss of nerve cells in the central nervous system (CNS), affect millions of people worldwide. Some of these conditions, including amyotrophic lateral sclerosis (ALS) and frontotemporal dementia (FTD), have been linked with abnormalities affecting a protein called TDP-43."
-        },
-        {
-          "id": "https://www.miragenews.com/pharmacogwas-study-design-analysis-and-clinical-1800242/",
-          "title": "PharmacoGWAS: Study Design, Analysis and Clinical Translation",
-          "url": "https://www.miragenews.com/pharmacogwas-study-design-analysis-and-clinical-1800242/",
-          "source": "Mirage News",
-          "image": "https://cdn1.miragenews.com/tmp_cache?cdn=cdn.pixabay.com%2Fphoto%2F2017%2F10%2F04%2F09%2F56%2Fchemist-2815640_960_720.jpg",
-          "publishedAt": "2026-12-25T15:06:00Z",
-          "description": "IntroductionInter-individual variability in drug efficacy and toxicity limits precision therapeutics. Candidate-gene pharmacogenomics and star-allele"
-        },
-        {
-          "id": "https://www.arageek.com/en/ai-chatbots-abandon-safe-medical-advice-when-patients-push-back-science-study-finds",
-          "title": "AI chatbots abandon safe medical advice when patients push back, Science study finds",
-          "url": "https://www.arageek.com/en/ai-chatbots-abandon-safe-medical-advice-when-patients-push-back-science-study-finds",
-          "source": "Arageek",
-          "image": "https://cdn.arageek.com/en-magazine/arageek-en-2026-12-25-1610-chatbots-medical-advice.jpg",
-          "publishedAt": "2026-12-25T15:03:54Z",
-          "description": "A study in Science found that 13 AI models from nine developers gave safe medical advice at first, then backed down when patients objected."
-        }
-      ],
-      "fetchedAt": 1798256766045
-    },
-    "technology": {
-      "stories": [
-        {
-          "id": "https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons/",
-          "title": "Common Reasons Your iPhone Battery Can Drain While Charging",
-          "url": "https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons/",
-          "source": "Engadget",
-          "image": "https://www.engadget.com/img/gallery/common-reasons-your-iphone-battery-can-drain-while-charging/l-intro-1797967332.jpg",
-          "publishedAt": "2026-12-25T15:45:00Z",
-          "description": "If your iPhone loses power while on the charger, you need to take a look at the conditions it's in and the charger you're using."
-        },
-        {
-          "id": "https://www.notebookcheck.net/Well-rated-1960s-themed-FPS-headlines-as-2026-Christmas-mystery-free-game-on-Epic-Games-Store.1488527.0.html",
-          "title": "Well-rated 1960s-themed FPS headlines as 2026 Christmas mystery free game on Epic Games Store",
-          "url": "https://www.notebookcheck.net/Well-rated-1960s-themed-FPS-headlines-as-2026-Christmas-mystery-free-game-on-Epic-Games-Store.1488527.0.html",
-          "source": "Notebookcheck",
-          "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Epic-Games-Store-10th-mystery-free-game-for-2026-revealed.jpg",
-          "publishedAt": "2026-12-25T15:41:00Z",
-          "description": "The 10th mystery free game on Epic Games Store will shortly be unveiled, but as with other times, reliable leaker MeguminShiro has revealed the freebie early. It's set to be Deathloop, a first-person shooter with stealth and murder-puzzle in the mix. Update: it's confirmed."
-        },
-        {
-          "id": "https://9to5google.com/2026/12/25/google-pixel-internal-wallpapers/",
-          "title": "Google shares wallpapers showing the inside of every Pixel yet",
-          "url": "https://9to5google.com/2026/12/25/google-pixel-internal-wallpapers/",
-          "source": "9to5Google",
-          "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/09/pixel-11-blueprint-wallpaper.jpg?quality=82&strip=all&resize=1200,628",
-          "publishedAt": "2026-12-25T15:40:00Z",
-          "description": "As a little holiday treat today, Google has shared wallpapers that show off the internals of every Google Pixel generation..."
-        },
-        {
-          "id": "https://www.cined.com/nablet-x-ocn-media-extension-final-cut-pro-sony-fx5/",
-          "title": "Free nablet Extension Brings Sony FX5 X-OCN Footage to Final Cut Pro",
-          "url": "https://www.cined.com/nablet-x-ocn-media-extension-final-cut-pro-sony-fx5/",
-          "source": "CineD",
-          "image": "https://www.cined.com/content/uploads/2026/12/nablet-x-ocn-media-extension-sony-fx5-burano-final-cut-pro-featured.jpg",
-          "publishedAt": "2026-12-25T15:37:09Z",
-          "description": "X-OCN Final Cut Pro editing now covers the Sony FX5: nablet's free Media Extension 1.3.1 adds C1, C2 and an EI fix."
-        },
-        {
-          "id": "https://www.eurekalert.org/news-releases/1157225",
-          "title": "PharmacoGWAS for drug response: study design, phenotype and exposure definition, bioinformatics pipelines, functional interpretation, and clinical translation",
-          "url": "https://www.eurekalert.org/news-releases/1157225",
-          "source": "EurekAlert!",
-          "image": "https://www.eurekalert.org/images/EurekAlert-bluebg_Twitter_601X601.png",
-          "publishedAt": "2026-12-25T15:35:36Z",
-          "description": "Inter-individual variability in drug efficacy and toxicity limits precision therapeutics. Candidate-gene pharmacogenomics and star-allele guidelines are clinically useful but incomplete. Pharmacogenomic genome-wide association studies (pharmacoGWAS) can discover variants beyond known pharmacogenes associated with efficacy, adverse drug reactions (ADRs), dose requirements, pharmacokinetics, and pharmacodynamics. This narrative mini-review provides a practical, gene-expression-aware framework covering study design, phenotype and exposure definition, reproducible bioinformatics, functional interpretation, and clinical translation."
-        },
-        {
-          "id": "https://www.highsnobiety.com/p/on-bond-store-interview/",
-          "title": "The Vintage Store With Grails for Everyone, Even Ballhogs",
-          "url": "https://www.highsnobiety.com/p/on-bond-store-interview/",
-          "source": "Highsnobiety",
-          "image": "https://www.highsnobiety.com/static-assets/dato/1798068949-img_4530_hero.jpg",
-          "publishedAt": "2026-12-25T15:27:00Z",
-          "description": "According to On Bond’s Daniel “Dax” Galak, the problem with archive shopping is that everyone’s trying to be first."
-        },
-        {
-          "id": "https://aiweekly.co/alerts/things-326-opens-mcp-public-beta-to-chatgpt-claude-grok",
-          "title": "Things 3.26 opens MCP public beta to ChatGPT, Claude, Grok",
-          "url": "https://aiweekly.co/alerts/things-326-opens-mcp-public-beta-to-chatgpt-claude-grok",
-          "source": "AI Weekly",
-          "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?w=1024",
-          "publishedAt": "2026-12-25T15:26:40Z",
-          "description": "To-do app Things now takes instructions from ChatGPT, Claude and Grok. Cultured Code, maker of what TechCrunch reports is \"Apple's 2026 Mac App of the…"
-        },
-        {
-          "id": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-          "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-          "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-          "source": "BleepingComputer",
-          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/25/malicious-linux.jpg",
-          "publishedAt": "2026-12-25T15:21:32Z",
-          "description": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root."
-        },
-        {
-          "id": "https://cwibc.co.id/en/google-debian-anacron-backdoor",
-          "title": "Google Exposes Root-Level Backdoor in Debian Anacron Package",
-          "url": "https://cwibc.co.id/en/google-debian-anacron-backdoor",
-          "source": "cwibc.co.id",
-          "image": "https://cdn.cwibc.co.id/media/images/2026/12/rmZHXdvOni.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
-          "publishedAt": "2026-12-25T15:19:44Z",
-          "description": "Google researchers uncovered a hidden backdoor in Debian Anacron packages that could execute attacker-controlled payloads with root privileges."
-        },
-        {
-          "id": "https://gonintendo.com/contents/68534-sonic-team-was-told-the-sonic-series-should-be-discontinued-during-sonic-frontiers",
-          "title": "Sonic Team was told the Sonic series should be discontinued during Sonic Frontiers' development, director reveals Switch 2 porting process",
-          "url": "https://gonintendo.com/contents/68534-sonic-team-was-told-the-sonic-series-should-be-discontinued-during-sonic-frontiers",
-          "source": "GoNintendo",
-          "image": "https://gonintendo.com/attachments/image/90571/file/medium-a83a029b73809c121cd41d9603ffb0f1.jpg",
-          "publishedAt": "2026-12-25T15:19:05Z",
-          "description": "Say it ain't so, Sonic!"
-        },
-        {
-          "id": "https://shavercheck.com/reviews/izumi-izf-e863-review/",
-          "title": "E863 Review: An Atypical 6",
-          "url": "https://shavercheck.com/reviews/izumi-izf-e863-review/",
-          "source": "ShaverCheck",
-          "image": "https://shavercheck.com/_shavercheck/wp-content/uploads/2026/12/favicon-1.png",
-          "publishedAt": "2026-12-25T15:17:09Z",
-          "description": "Here's our review of the Izumi Everedge IZF-E863, an affordable 6-blade shaver that offers some unique features and decent performance."
-        },
-        {
-          "id": "https://www.motorcycles.news/en/ktm-factory-edition-price-2027-sx-f/",
-          "title": "Premium Over the SX-F and Tech",
-          "url": "https://www.motorcycles.news/en/ktm-factory-edition-price-2027-sx-f/",
-          "source": "www.motorcycles.news",
-          "image": "https://www.motorcycles.news/wp-content/uploads/2026/11/ktm-450-sx-f-factory-edition-2027-022-1030x773.jpg",
-          "publishedAt": "2026-12-25T15:17:00Z",
-          "description": "KTM Factory Edition price in Germany: 1,400 euros above the SX-F, 63.8 hp for the 450. What the premium buys and how the factory KTM is built.",
+          "id": "https://www.bastillepost.com/global/article/6486905-china-myanmar-thailand-police-arrest-478-suspects-in-joint-crackdown-on-telecom-fraud",
+          "title": "China, Myanmar, Thailand police arrest 478 suspects in joint crackdown on telecom fraud",
+          "url": "https://www.bastillepost.com/global/article/6486905-china-myanmar-thailand-police-arrest-478-suspects-in-joint-crackdown-on-telecom-fraud",
+          "source": "巴士的報",
+          "image": "https://image.bastillepost.com/640x/wp-content/uploads/global/2026/12/8514503_1798233512002_a_FB.jpg",
+          "publishedAt": "2026-12-25T21:27:20Z",
+          "description": "Police from China, Myanmar and Thailand have arrested 478 suspects linked to telecom fraud in Myanma",
           "place": {
-            "id": "country:germany",
-            "name": "Germany",
+            "id": "country:thailand",
+            "name": "Thailand",
             "kind": "country",
             "country": "",
-            "lat": 50.962,
-            "lon": 9.678
+            "lat": 15.46,
+            "lon": 101.073
           }
         },
         {
-          "id": "https://www.digitalcameraworld.com/photography/awards-and-competitions/these-are-the-best-cameras-and-lenses-of-the-year-announced-by-australian-camera-magazine",
-          "title": "These are the best cameras and lenses of the year, announced by Australian Camera Magazine",
-          "url": "https://www.digitalcameraworld.com/photography/awards-and-competitions/these-are-the-best-cameras-and-lenses-of-the-year-announced-by-australian-camera-magazine",
-          "source": "Digital Camera World",
-          "image": "https://cdn.mos.cms.futurecdn.net/UNidHHcZRp5ucdehfe9wdZ-2560-80.jpg",
-          "publishedAt": "2026-12-25T15:15:00Z",
-          "description": "After signs of recovery in 2025, the camera industry again faced a challenging year – mostly due to external circumstances. But there have been some real highlights…",
+          "id": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
+          "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
+          "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
+          "source": "Al Jazeera",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T142840Z_1383231651_RC20FPAES29C_RTRMADP_3_IRAN-CRISIS-YEMEN-TAIZ-1798216165.jpg?resize=1920%2C1440",
+          "publishedAt": "2026-12-25T21:22:30Z",
+          "description": "Houthi media report two dead in the Ras Isa attack as thousands of families flee fighting in southwestern Yemen.",
+          "place": {
+            "id": "country:yemen",
+            "name": "Yemen",
+            "kind": "country",
+            "country": "",
+            "lat": 15.328,
+            "lon": 45.874
+          }
+        },
+        {
+          "id": "https://www.rollingstone.com/culture/culture-news/pope-leo-xiv-ai-warning-christmas-day-message-1235683489/",
+          "title": "Pope Leo XIV Again Warns of AI in Christmas Day Message",
+          "url": "https://www.rollingstone.com/culture/culture-news/pope-leo-xiv-ai-warning-christmas-day-message-1235683489/",
+          "source": "Rolling Stone",
+          "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2311656854.jpg?w=1600&h=900&crop=1",
+          "publishedAt": "2026-12-25T21:19:39Z",
+          "description": "Pope Leo XIV once again issued a warning about artificial intelligence in the pontiff’s Christmas Day message."
+        }
+      ],
+      "fetchedAt": 1798281780415
+    },
+    "sports": {
+      "stories": [
+        {
+          "id": "https://www.si.com/nba/kings/onsi/domantas-sabonis-stays-positive-about-kings-4-25-start-this-season",
+          "title": "Domantas Sabonis Stays Positive About Kings' 4",
+          "url": "https://www.si.com/nba/kings/onsi/domantas-sabonis-stays-positive-about-kings-4-25-start-this-season",
+          "source": "Sports Illustrated",
+          "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_1037,y_125,w_4635,h_2607/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/inside_the_kings/01maqnsshpef7r3d0xn7.jpg",
+          "publishedAt": "2026-12-25T22:42:56Z",
+          "description": "The Sacramento Kings' star center is holding out hope after a disastrous start.",
+          "place": {
+            "id": "city:united-states-sacramento",
+            "name": "Sacramento",
+            "kind": "city",
+            "country": "United States",
+            "lat": 38.577,
+            "lon": -121.472
+          }
+        },
+        {
+          "id": "https://www.nba.com/heat/news/coups-takeaways-celtics-roll-christmas-antetokounmpo-adebayo-tatum",
+          "title": "HEAT Fall to Celtics on Christmas Day, Drop Two Straight",
+          "url": "https://www.nba.com/heat/news/coups-takeaways-celtics-roll-christmas-antetokounmpo-adebayo-tatum",
+          "source": "NBA.com",
+          "image": "https://cdn.nba.com/teams/uploads/sites/1610612748/2026/12/GettyImages-2310745608_TAKEAWAYS_1200x630.jpg",
+          "publishedAt": "2026-12-25T22:40:00Z",
+          "description": "Miami drops a 131-85 decision to Boston on Christmas. HEAT's offense stalls under Celtics' defense as they lose second consecutive game.",
+          "place": {
+            "id": "city:united-states-miami",
+            "name": "Miami",
+            "kind": "city",
+            "country": "United States",
+            "lat": 25.79,
+            "lon": -80.226
+          }
+        },
+        {
+          "id": "https://www.goal.com/en/news/live-stream-online-tv-where-to-watch-oh-leuven-v-westerlo/blt8b95a2514fae7956",
+          "title": "OH Leuven vs Westerlo: Where to Watch, Live Stream, TV Channel and Kick-Off Time",
+          "url": "https://www.goal.com/en/news/live-stream-online-tv-where-to-watch-oh-leuven-v-westerlo/blt8b95a2514fae7956",
+          "source": "Goal.com",
+          "image": "https://assets.goal.com/images/v3/JEMt_N5MWFYcpx31D5yxh_DESKTOP/image.jpg",
+          "publishedAt": "2026-12-25T22:38:59Z",
+          "description": "Where to watch OH Leuven vs Westerlo in First Division A at King Power at Den Dreef. Get broadcast status, kick-off time details, team news, form and head-to-head record."
+        },
+        {
+          "id": "https://sports.yahoo.com/nfl/live/bills-broncos-score-live-updates-highlights-stats-week-16-christmas-game-201941999.html",
+          "title": "Bills vs. Broncos live updates, inactives, where to watch: Josh Allen, Bo Nix face off in divisional-round playoff rematch",
+          "url": "https://sports.yahoo.com/nfl/live/bills-broncos-score-live-updates-highlights-stats-week-16-christmas-game-201941999.html",
+          "source": "Yahoo Sports",
+          "image": "https://s.yimg.com/lo/mysterio/api/7bc12dfa30aa1f6a7c4706789938422d637e9dae3ce713390fb2ca3505f73ed8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F7c2d1a10-782c-43c7-9c92-1d9adad59d17",
+          "publishedAt": "2026-12-25T22:35:04Z",
+          "description": "Josh Allen and Bo Nix take the field for a rematch of last year's divisional-round matchup on Christmas Day."
+        },
+        {
+          "id": "https://sports.yahoo.com/mma/articles/daniel-cormier-excited-islam-makhachev-223231300.html",
+          "title": "Daniel Cormier Excited for Islam Makhachev in RAF",
+          "url": "https://sports.yahoo.com/mma/articles/daniel-cormier-excited-islam-makhachev-223231300.html",
+          "source": "Yahoo Sports",
+          "image": "https://s.yimg.com/lo/mysterio/api/4e77a72d49b13bf335c3357c0e40b62f2c8fb3a70ea567977ba4f0b765798861/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2F58b8b698f3ad1ed94239b3d6ddbe8b0c.jpg",
+          "publishedAt": "2026-12-25T22:32:31Z",
+          "description": "UFC commentator Daniel Cormier is excited to see UFC welterweight champion Islam Makhachev compete in wrestling for RAF. The post Daniel Cormier Excited for Islam Makhachev in RAF appeared first on HEAVY."
+        },
+        {
+          "id": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
+          "title": "De Zerbi says Tottenham must spend in January to keep up with competition",
+          "url": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
+          "source": "The Guardian",
+          "image": "https://i.guim.co.uk/img/media/75dbfed541a841a93580e2f466e870ce06b931a9/291_0_2920_2336/master/2920.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e61724d41a04ee2f23bfe8e549a90ac0",
+          "publishedAt": "2026-12-25T22:32:00Z",
+          "description": "Spurs’ Italian manager said: ‘Arsenal, Liverpool won and they spent money’, while he also backed Dominic Solanke to find his goalscoring form",
+          "place": {
+            "id": "country:italy",
+            "name": "Italy",
+            "kind": "country",
+            "country": "",
+            "lat": 44.732,
+            "lon": 11.077
+          }
+        },
+        {
+          "id": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+          "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+          "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+          "source": "The Guardian",
+          "image": "https://i.guim.co.uk/img/media/c36d5372c7b827366bf43340cfdf8131805db990/664_0_4618_3695/master/4618.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6e8518bc53d513682f6f4c35b56ac3f9",
+          "publishedAt": "2026-12-25T22:32:00Z",
+          "description": "Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy",
+          "place": {
+            "id": "country:switzerland",
+            "name": "Switzerland",
+            "kind": "country",
+            "country": "",
+            "lat": 46.719,
+            "lon": 7.464
+          }
+        },
+        {
+          "id": "https://www.si.com/soccer/premier-league-predictions-gameweek-17-2026-27",
+          "title": "Premier League Predictions: Liverpool to Come Unstuck at Hull; Man Utd Find a Way",
+          "url": "https://www.si.com/soccer/premier-league-predictions-gameweek-17-2026-27",
+          "source": "Sports Illustrated",
+          "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_1919,h_1079/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/si/01mahfejxgfj6zb6jy87.png",
+          "publishedAt": "2026-12-25T22:30:00Z",
+          "description": "Seven games take place on Boxing Day with a further three to follow the day after."
+        },
+        {
+          "id": "https://www.theguardian.com/sport/live/2026/dec/26/australia-v-new-zealand-third-test-boxing-day-one-cricket-mcg-live-updates",
+          "title": "Australia v New Zealand: third men’s cricket Test, day one - live",
+          "url": "https://www.theguardian.com/sport/live/2026/dec/26/australia-v-new-zealand-third-test-boxing-day-one-cricket-mcg-live-updates",
+          "source": "The Guardian",
+          "image": "https://i.guim.co.uk/img/media/bf3ebd07e50a666c67771b97ce73ad5d390cdb53/0_0_3898_3118/master/3898.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=9d88778f5313fa6b7b0f8488d6eb77ae",
+          "publishedAt": "2026-12-25T22:30:00Z",
+          "description": "Over-by-over report: Australia seek to bounce back in the Boxing Day Test after a rare defeat to the Black Caps on home turf. Join our writers for updates",
           "place": {
             "id": "country:australia",
             "name": "Australia",
@@ -1313,70 +726,696 @@
           }
         },
         {
-          "id": "https://www.cbr.com/33-year-old-arcade-classic-returns-with-new-playstation-xbox-nintendo-releases-december-24/",
-          "title": "33-Year-Old Arcade Classic Returns With New PlayStation, Xbox & Nintendo Releases December 24",
-          "url": "https://www.cbr.com/33-year-old-arcade-classic-returns-with-new-playstation-xbox-nintendo-releases-december-24/",
-          "source": "Comic Book Resources",
-          "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/gaiapolis_1600x900.png?w=1600&h=900&fit=crop",
-          "publishedAt": "2026-12-25T15:13:31Z",
-          "description": "Konami's 1993 arcade classic Gaiapolis is now available via Arcade Archives."
-        },
-        {
-          "id": "https://www.cbr.com/nintendo-playstation-files-discovered-after-30-years/",
-          "title": "Lost Nintendo PlayStation Files Discovered More Than 30 Years Later",
-          "url": "https://www.cbr.com/nintendo-playstation-files-discovered-after-30-years/",
-          "source": "Comic Book Resources",
-          "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/nintendo-playstation-prototype.jpg?w=1600&h=900&fit=crop",
-          "publishedAt": "2026-12-25T15:13:31Z",
-          "description": "Over three decades after the doomed collaboration between Nintendo and Sony, \"historically significant\" files for the prototype have been found."
-        },
-        {
-          "id": "https://wccftech.com/gta-vi-mod-cuts-vodka-pc-port-startup-time-by-a-staggering-68/",
-          "title": "GTA VI Mod Cuts VODKA PC Port Startup Time By A Staggering 68%, Getting Players Into Vice City In Just 13 Seconds Instead Of 40",
-          "url": "https://wccftech.com/gta-vi-mod-cuts-vodka-pc-port-startup-time-by-a-staggering-68/",
-          "source": "Wccftech",
-          "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GTA-VI-Faster-Startup.jpg",
-          "publishedAt": "2026-12-25T15:10:51Z",
-          "description": "Faster Startup mod reduces GTA VI launch time by 68%, cutting it from 40 to 13 seconds on the VODKA port amidst ongoing DMCA challenges."
-        },
-        {
-          "id": "https://www.arageek.com/en/google-messages-redesign-brings-circular-pinned-chats-regrouped-settings-and-a-new-search-button",
-          "title": "Google Messages redesign brings circular pinned chats, regrouped settings and a new search button",
-          "url": "https://www.arageek.com/en/google-messages-redesign-brings-circular-pinned-chats-regrouped-settings-and-a-new-search-button",
-          "source": "Arageek",
-          "image": "https://cdn.arageek.com/en-magazine/arageek-en-2026-12-25-1605-google-messages-dec.jpg",
-          "publishedAt": "2026-12-25T15:03:54Z",
-          "description": "Google Messages for Android is rolling out a redesign with circular pinned chats, settings grouped into six categories and a floating search button."
-        },
-        {
-          "id": "https://www.cnet.com/tech/mobile/set-up-new-iphone-no-stress-ways/",
-          "title": "Hassle New iPhone Setup: Use These 4 Methods to Transfer Your Data and Stay Sane",
-          "url": "https://www.cnet.com/tech/mobile/set-up-new-iphone-no-stress-ways/",
-          "source": "CNET",
-          "image": "https://www.cnet.com/wp-content/uploads/sites/2/iPhone-Duo-vs.-iPhone-Air.jpg",
-          "publishedAt": "2026-12-25T15:00:35Z",
-          "description": "No one needs stress when setting up a new iPhone, especially during the holidays. Here's how to move all your information."
-        },
-        {
-          "id": "https://www.pcmag.com/deals/cancel-your-cloud-subscription-with-10tb-of-lifetime-storage-for-72-off",
-          "title": "Cancel Your Cloud Subscription With 10TB of Lifetime Storage for 72% Off",
-          "url": "https://www.pcmag.com/deals/cancel-your-cloud-subscription-with-10tb-of-lifetime-storage-for-72-off",
-          "source": "PCMag",
-          "image": "https://i.pcmag.com/imagery/articles/07rLNsY2oGgv0nDbpEnYImb-1.fit_lim.size_1200x630.v1797870282.png",
-          "publishedAt": "2026-12-25T15:00:32Z",
-          "description": "Drime's Advanced++ plan includes an encrypted Vault and EU hosting for a one-time $360, down from $1,299 for a limited time!"
-        },
-        {
-          "id": "https://www.gsmarena.com/heres_another_look_at_the_iphone_20_pros_quadcurved_front_glass-news-76062.php",
-          "title": "Here's another look at the iPhone 20 Pro's quad-curved front glass",
-          "url": "https://www.gsmarena.com/heres_another_look_at_the_iphone_20_pros_quadcurved_front_glass-news-76062.php",
-          "source": "GSMArena.com",
-          "image": "https://fdn.gsmarena.com/imgroot/news/26/12/iphone-20-pro-front-glass-new-leak/-952x498w6/gsmarena_00.jpg",
-          "publishedAt": "2026-12-25T15:00:02Z",
-          "description": "Apple is said to launch four iPhone 20 Pro models, two with quad-curved front panels. Back in November, a tipster shared a video of what was claimed to be..."
+          "id": "https://www.news.com.au/sport/rugby-star-charlie-willett-announces-divorce-in-iconic-christmas-day-post/news-story/a562777c447586a3a5b8fce91f1219e6",
+          "title": "Rugby star Charlie Willett announces divorce in ‘iconic’ Christmas Day post",
+          "url": "https://www.news.com.au/sport/rugby-star-charlie-willett-announces-divorce-in-iconic-christmas-day-post/news-story/a562777c447586a3a5b8fce91f1219e6",
+          "source": "News.com.au",
+          "image": "https://content.api.news/v3/images/bin/06f1590d4a066a5c94c92494e69a6e77",
+          "publishedAt": "2026-12-25T22:27:08Z",
+          "description": "A former rugby star has announced her divorce on Christmas Day in a social media post her followers have labelled “iconic”."
         }
       ],
-      "fetchedAt": 1798256771227
+      "fetchedAt": 1798281782969
+    },
+    "entertainment": {
+      "stories": [
+        {
+          "id": "https://variety.com/2026/tv/news/savannah-guthrie-nancy-christmas-eve-message-hole-hearts-1236984473/",
+          "title": "Savannah Guthrie Remembers Her Mother Nancy on Christmas Eve",
+          "url": "https://variety.com/2026/tv/news/savannah-guthrie-nancy-christmas-eve-message-hole-hearts-1236984473/",
+          "source": "Variety",
+          "image": "https://variety.com/wp-content/uploads/2026/02/MixCollage-07-Feb-2026-04-59-PM-7118.jpg?crop=0px%2C7px%2C1200px%2C675px&resize=1000%2C563",
+          "publishedAt": "2026-12-25T22:40:00Z",
+          "description": "'Today' anchor Savannah Guthrie posted a touching tribute on Instagram to her missing mother, Nancy Guthrie, on Christmas Eve."
+        },
+        {
+          "id": "https://www.cbr.com/goliath-netflix-streaming-success-december-2026/",
+          "title": "Landman Star Billy Bob Thornton's 4-Season Legal Drama Is a Netflix Hit After Just 1 Day",
+          "url": "https://www.cbr.com/goliath-netflix-streaming-success-december-2026/",
+          "source": "Comic Book Resources",
+          "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/01/billy-bob-thornton-in-goliath.jpg?w=1600&h=900&fit=crop",
+          "publishedAt": "2026-12-25T22:39:45Z",
+          "description": "Before Landman, Billy Bob Thornton played a washed-up lawyer in an underrated legal drama."
+        },
+        {
+          "id": "https://www.news.com.au/entertainment/celebrity-life/royals/queen-camilla-skips-christmas-service-at-the-last-minute-due-to-flu/news-story/ff8e2c954f3643bef90d91c61a224804",
+          "title": "Grown-up Prince George towers over siblings, Queen Camilla skips Christmas service at the last minute due to flu",
+          "url": "https://www.news.com.au/entertainment/celebrity-life/royals/queen-camilla-skips-christmas-service-at-the-last-minute-due-to-flu/news-story/ff8e2c954f3643bef90d91c61a224804",
+          "source": "News.com.au",
+          "image": "https://content.api.news/v3/images/bin/77c8fd5c71e8e1ef394e06e5c998516e",
+          "publishedAt": "2026-12-25T22:39:37Z",
+          "description": "Prince George has surprised onlookers with a growth spurt, towering over his siblings Princess Charlotte and Prince Louis at the royal family’s Christmas Day service in Sandringham."
+        },
+        {
+          "id": "https://www.nine.com.au/entertainment/celebrity/kanye-west-bianca-censori-wedding-video-dress-outfit-reveal-20261226-p61osz.html",
+          "title": "Kanye West, Bianca Censori wedding video: Huge reveal just hours away",
+          "url": "https://www.nine.com.au/entertainment/celebrity/kanye-west-bianca-censori-wedding-video-dress-outfit-reveal-20261226-p61osz.html",
+          "source": "Nine.com.au",
+          "image": "https://static.ffx.io/images/$zoom_1.956%2C$multiply_1%2C$ratio_1.777778%2C$width_1059%2C$x_1310%2C$y_332/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/3e2a2236a0d405ca2c48ee0544a37708e6a5f0d4da745ddf5e90b50fb00f0e5f",
+          "publishedAt": "2026-12-25T22:36:35Z",
+          "description": "Kanye West and Bianca Censori have announced they will be posting their wedding video for the whole world to see in a matter of hours. Read more."
+        },
+        {
+          "id": "https://www.nine.com.au/entertainment/celebrity/clint-eastwood-death-children-tributes-laurie-kimber-kyle-alison-scott-kathryn-francesca-morgan-20261226-p61osu.html",
+          "title": "Clint Eastwood death: Three more of his eight children break their silence",
+          "url": "https://www.nine.com.au/entertainment/celebrity/clint-eastwood-death-children-tributes-laurie-kimber-kyle-alison-scott-kathryn-francesca-morgan-20261226-p61osu.html",
+          "source": "Nine.com.au",
+          "image": "https://static.ffx.io/images/$zoom_0.3696%2C$multiply_3%2C$ratio_1.777778%2C$width_1059%2C$x_35%2C$y_0/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/39d4730fb90dd44dda062cebefbfd843e72c247d9c8c308c81a52fa6c40a6e8e",
+          "publishedAt": "2026-12-25T22:36:09Z",
+          "description": "Most of Clint Eastwood’s eight children have now broken their silence following his death from natural causes on Wednesday. He was 96. Read more."
+        },
+        {
+          "id": "https://metro.co.uk/2026/12/25/lindas-revenge-max-mick-lie-eastenders-spoilers-reveal-happens-next-29863270/",
+          "title": "Linda’s revenge on Max over Mick lie as EastEnders spoilers reveal what happens next",
+          "url": "https://metro.co.uk/2026/12/25/lindas-revenge-max-mick-lie-eastenders-spoilers-reveal-happens-next-29863270/",
+          "source": "Metro.co.uk",
+          "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_325082992-e3ba_1798240560.jpg?quality=90&strip=all&w=1200&h=630&crop=1",
+          "publishedAt": "2026-12-25T22:35:00Z",
+          "description": "Metro unveils new EastEnders spoilers for Boxing Day tomorrow (Saturday, December 26) as Linda reels after Mick's comeback."
+        },
+        {
+          "id": "https://www.usatoday.com/story/entertainment/movies/2026/12/25/daniel-tay-elf-new-career/93378800007/",
+          "title": "Former 'Elf' star Daniel Tay unexpected new career revealed",
+          "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/25/daniel-tay-elf-new-career/93378800007/",
+          "source": "USA Today",
+          "image": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/25/USAT/93378899007-getty-images-2769314.jpg?crop=2999,1687,x0,y161&width=2999&height=1687&format=pjpg&auto=webp",
+          "publishedAt": "2026-12-25T22:34:00Z",
+          "description": "Former \"Elf\" star Daniel Tay has an unexpected new career and has left Hollywood in his past.",
+          "place": {
+            "id": "city:united-states-los-angeles",
+            "name": "Los Angeles",
+            "kind": "city",
+            "country": "United States",
+            "lat": 33.992,
+            "lon": -118.182
+          }
+        },
+        {
+          "id": "https://www.yahoo.com/entertainment/celebrity/articles/tiktoker-says-fans-blaming-justin-223038573.html",
+          "title": "TikToker Says Fans Blaming Justin Timberlake for Britney Spears’ Treatment Are Forgetting Who Read the Tabloids",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/tiktoker-says-fans-blaming-justin-223038573.html",
+          "source": "Yahoo",
+          "image": "https://s.yimg.com/lo/mysterio/api/4453c7db25d92392def781410c3506f65dbd1fb3a9da9b3b0f3c2e10a1ce694d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2Ff746c138e5cdeb58cc345d990f283057.jpg",
+          "publishedAt": "2026-12-25T22:30:38Z",
+          "description": "TikTok creator Jahelis has an answer for fans who wonder why Justin Timberlake felt so comfortable joking about Britney Spears in interviews. “Because you laughed,” she said. On December 24, a day aft..."
+        },
+        {
+          "id": "https://www.polygon.com/dragon-age-alternatives-2027-rpgs/",
+          "title": "4 Fantasy RPGs Out in 2027 That Are Better Than Waiting For a New Dragon Age",
+          "url": "https://www.polygon.com/dragon-age-alternatives-2027-rpgs/",
+          "source": "Polygon.com",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/solasta-2-party-loading-screen.jpg?w=1200&h=675&fit=crop",
+          "publishedAt": "2026-12-25T22:30:17Z",
+          "description": "Dragon Age might not ever get a new entry, but you can fill the void soon with these four exciting upcoming fantasy RPGs."
+        },
+        {
+          "id": "https://tech.yahoo.com/gaming/articles/sekiro-anime-gets-trailer-january-223000509.html",
+          "title": "Sekiro Anime Gets a New Trailer Before Its January 6 Crunchyroll Premiere",
+          "url": "https://tech.yahoo.com/gaming/articles/sekiro-anime-gets-trailer-january-223000509.html",
+          "source": "Yahoo Tech",
+          "image": "https://s.yimg.com/lo/mysterio/api/00476c89a77f722cf86677b66c66eb0087bd7bc04948f43d630d73587ab89417/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgamedaily_articles_552%2Fe87c35893e70fdb4d5558800e16af50a.jpg",
+          "publishedAt": "2026-12-25T22:30:00Z",
+          "description": "Wolf and Kuro's story gets eight episodes of hand-drawn anime."
+        },
+        {
+          "id": "https://www.yahoo.com/entertainment/celebrity/articles/hilary-swank-gives-birth-her-222600769.html",
+          "title": "Hilary Swank gives birth to her third child at age 52",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/hilary-swank-gives-birth-her-222600769.html",
+          "source": "Yahoo",
+          "image": "https://s.yimg.com/lo/mysterio/api/bad65b29f49ff68126e992d44ba2e17bfcf6e29d0b6b6a68dd351c3d9db83bb4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcbs_news_897%2Fd37a561a19b0e7966631e2e0d3b9c150.jpg_up.jpg",
+          "publishedAt": "2026-12-25T22:26:00Z",
+          "description": "The two-time Oscar-winning actress gave birth to twins in 2023 at the age of 48."
+        },
+        {
+          "id": "https://biz.chosun.com/en/en-entertainment/2026/12/26/ARNOYNGGS5CK3IMFY2SQ4TTNKY/",
+          "title": "Jo Kwon shares Christmas with friends amid relationship rumors",
+          "url": "https://biz.chosun.com/en/en-entertainment/2026/12/26/ARNOYNGGS5CK3IMFY2SQ4TTNKY/",
+          "source": "Chosunbiz",
+          "image": "https://biz.chosun.com/resizer/v2/MU4WGN3CMIZTINRWMMZGEOJWMU.jpg?auth=67ce997c3e99538a79df0da97f5351533e153888a33c3be3edf22b90db3e2761&width=600&height=315&smart=true",
+          "publishedAt": "2026-12-25T22:21:00Z",
+          "description": "Singer Jo Kwon shared a glimpse of his Christmas with friends, unfazed by public speculation about his relationship with Koo Yong-gyu."
+        },
+        {
+          "id": "https://variety.com/2026/tv/news/j-k-rowling-harry-potter-series-this-time-we-did-it-right-1236984474/",
+          "title": "'This Time, We Did it Right'",
+          "url": "https://variety.com/2026/tv/news/j-k-rowling-harry-potter-series-this-time-we-did-it-right-1236984474/",
+          "source": "Variety",
+          "image": "https://variety.com/wp-content/uploads/2026/12/The-World-Premiere-of-Fantastic-Beasts-The-Secrets-of-Dumbledore-1000.jpg?w=1000&h=563&crop=1",
+          "publishedAt": "2026-12-25T22:18:00Z",
+          "description": "\"Harry Potter\" creator J.K. Rowling appeared to shade the series of movies based on her books in her assessment of HBO's series about the boy wizard."
+        },
+        {
+          "id": "https://www.cbr.com/super-8-coming-to-paramount-plus-january-2027/",
+          "title": "J.J. Abrams and Steven Spielberg's $260 Million Sci-Fi Blockbuster Is Coming to Paramount+",
+          "url": "https://www.cbr.com/super-8-coming-to-paramount-plus-january-2027/",
+          "source": "Comic Book Resources",
+          "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/11/superr-8.jpg?w=1600&h=900&fit=crop",
+          "publishedAt": "2026-12-25T22:13:33Z",
+          "description": "Abrams' sci-fi blockbuster is a love letter to the 1970s and is coming to Paramount+ soon."
+        },
+        {
+          "id": "https://www.hollywoodreporter.com/news/general-news/russell-brand-company-dissolved-1236783978/",
+          "title": "Russell Brand's Company Could Be Dissolved Within Weeks",
+          "url": "https://www.hollywoodreporter.com/news/general-news/russell-brand-company-dissolved-1236783978/",
+          "source": "The Hollywood Reporter",
+          "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/FotoJet-2026-11-02T115057.348.jpg?w=1440&h=810&crop=1",
+          "publishedAt": "2026-12-25T22:03:53Z",
+          "description": "The U.K.'s corporate registry issued a strike-off notice after a filing deadline passed during his trial.",
+          "place": {
+            "id": "country:united-kingdom",
+            "name": "United Kingdom",
+            "kind": "country",
+            "country": "",
+            "lat": 54.403,
+            "lon": -2.116
+          }
+        },
+        {
+          "id": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-december-25-27/",
+          "title": "10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (December 25",
+          "url": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-december-25-27/",
+          "source": "Polygon.com",
+          "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/her-private-hell-1.jpg?w=1600&h=900&fit=crop",
+          "publishedAt": "2026-12-25T22:00:17Z",
+          "description": "In this week's streaming column, we have the new Nicolas Winding Refn, Quentin Tarantino's new story, and more."
+        },
+        {
+          "id": "https://ca.style.yahoo.com/hate-women-man-mocks-claim-220000614.html",
+          "title": "‘I hate when women say that': Man mocks claim that women handle tattoo pain better, only to faint 20 minutes into his own session as artist rushes to help",
+          "url": "https://ca.style.yahoo.com/hate-women-man-mocks-claim-220000614.html",
+          "source": "Yahoo Lifestyle Canada",
+          "image": "https://s.yimg.com/lo/mysterio/api/04c025d55fcb80aa829bfd2c26c225a35e36e8d2ab38d9ea1a37b6792ea87c7f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fknewz_994%2F63bdc5d0c9e174ba931edebbf08a8628.jpg",
+          "publishedAt": "2026-12-25T22:00:00Z",
+          "description": "Man who mocked a woman over pain tolerance fainted just 20 minutes into the session. BY: UNSPLASH In a viral TikTok video, a woman claimed that a man who disagreed with her about women’s ability to to..."
+        },
+        {
+          "id": "https://ca.style.yahoo.com/princess-catherine-could-30th-anniversary-220000390.html",
+          "title": "Princess Catherine Could 'Use 30th Anniversary of Diana's Death to Reunite William and Harry,' Insiders Say",
+          "url": "https://ca.style.yahoo.com/princess-catherine-could-30th-anniversary-220000390.html",
+          "source": "Yahoo Lifestyle Canada",
+          "image": "https://s.yimg.com/lo/mysterio/api/06c6b9bf99fb431897eaa5b2e4b6cc168550997aff9e2bab46c1f54ec5ac4e7c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fradar_online_557%2Fe0d024c885cb14ca172633c445a533f3.jpg",
+          "publishedAt": "2026-12-25T22:00:00Z",
+          "description": "Princess Catherine may be pulling out all the stops to reunite the brothers."
+        },
+        {
+          "id": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/25/harry-potter-severus-snape-paapa-essiedu-hbo-show-racism/93199321007/",
+          "title": "'Harry Potter' Snape Paapa Essiedu on new HBO show, racist backlash",
+          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/25/harry-potter-severus-snape-paapa-essiedu-hbo-show-racism/93199321007/",
+          "source": "USA Today",
+          "image": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/03/25/USAT/89321751007-paapaessiedu.jpg?crop=1919,1080,x0,y0&width=1919&height=1080&format=pjpg&auto=webp",
+          "publishedAt": "2026-12-25T22:00:00Z",
+          "description": "A lifelong fan of the wizarding world, Paapa Essiedu talks Alan Rickman's legacy and the challenges of reimagining Severus Snape from \"Harry Potter.\""
+        },
+        {
+          "id": "https://www.cbr.com/hunter-x-hunter-the-stage-4-new-key-visual-release/",
+          "title": "Hunter x Hunter Returns in January 2027 With New Look at Gon & Killua's Next Major Battle",
+          "url": "https://www.cbr.com/hunter-x-hunter-the-stage-4-new-key-visual-release/",
+          "source": "Comic Book Resources",
+          "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/03/gon-in-the-hunter-x-hunter-hunter-exam-in-the-anime.jpg?w=1600&h=900&fit=crop",
+          "publishedAt": "2026-12-25T21:57:05Z",
+          "description": "Hunter X Hunter officially returns in January 2027, as Gon and Killua finally take the stage once again."
+        }
+      ],
+      "fetchedAt": 1798281788073
+    },
+    "business": {
+      "stories": [
+        {
+          "id": "https://www.smh.com.au/national/nsw/where-s-our-cut-the-northern-sydney-suburb-at-the-epicentre-of-nsw-s-data-centre-boom-20261226-p61lpe.html",
+          "title": "Residents and City of Ryde council push back against rapid expansion",
+          "url": "https://www.smh.com.au/national/nsw/where-s-our-cut-the-northern-sydney-suburb-at-the-epicentre-of-nsw-s-data-centre-boom-20261226-p61lpe.html",
+          "source": "SMH.com.au",
+          "image": "https://static.ffx.io/images/$zoom_0.132375%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/2adfc26d1c1184b16635b14ef51024f7e9a11a50",
+          "publishedAt": "2026-12-25T22:30:00Z",
+          "description": "Seven data centres proposed or approved for Macquarie Park would cover an area equivalent to 22 football fields. Residents want to know what’s in it for them."
+        },
+        {
+          "id": "https://www.independent.co.uk/news/uk/home-news/euromillions-results-christmas-winner-lottery-b3108495.html",
+          "title": "UK EuroMillions player wins £45m Christmas Day jackpot",
+          "url": "https://www.independent.co.uk/news/uk/home-news/euromillions-results-christmas-winner-lottery-b3108495.html",
+          "source": "The Independent",
+          "image": "https://static.independent.co.uk/2026/09/26/10/2274028938..?trim=208,0,208,0&width=1200&height=800&crop=1200:800",
+          "publishedAt": "2026-12-25T22:29:00Z",
+          "description": "UK player matched all five main numbers and the lucky stars to scoop the EuroMillions jackpot on Christmas Day",
+          "place": {
+            "id": "country:united-kingdom",
+            "name": "United Kingdom",
+            "kind": "country",
+            "country": "",
+            "lat": 54.403,
+            "lon": -2.116
+          }
+        },
+        {
+          "id": "https://www.marketplace.org/story/2026/12/25/personal-income-growth-beat-inflation-in-november",
+          "title": "Personal incomes rose in November",
+          "url": "https://www.marketplace.org/story/2026/12/25/personal-income-growth-beat-inflation-in-november",
+          "source": "Marketplace.org",
+          "image": "https://img.apmcdn.org/50e447092c8555376b9a0f7a820b45db166ea4c4/widescreen/62aaa4-20261225-shoppers-walk-in-front-of-a-store-2000.jpg",
+          "publishedAt": "2026-12-25T22:28:14Z",
+          "description": "Personal incomes were up nearly 5% since November 2025, according to the latest PCE. But that rise in income was driven by specific industries."
+        },
+        {
+          "id": "https://www.yahoo.com/news/world/articles/nearly-157-000-worth-native-222000554.html",
+          "title": "Nearly $157,000 worth of native ant nests seized from a traveler at an airport in Brazil",
+          "url": "https://www.yahoo.com/news/world/articles/nearly-157-000-worth-native-222000554.html",
+          "source": "Yahoo",
+          "image": "https://s.yimg.com/lo/mysterio/api/24f0cc98592a902ec391e1e2af404a6c2e7a9fa58cb74623f8440ae6b655d047/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cool_down_737%2Fcb1b16d1f08ddad812bd670985c7c3f9.jpg",
+          "publishedAt": "2026-12-25T22:20:00Z",
+          "description": "Queens' colony-building ability makes them particularly valuable in the ant trade.",
+          "place": {
+            "id": "country:brazil",
+            "name": "Brazil",
+            "kind": "country",
+            "country": "",
+            "lat": -12.099,
+            "lon": -49.559
+          }
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+          "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+          "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+          "source": "The Hacker News",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha71F6gEIq3KLJzbk5w4PMcjDpVN5Dx6Lf_dwRSQZfAg-78sWmGbcYJdefTaZXK70mWMKnATdcLr0WIwnetOghUVFI3lL1WRd7lrTomhy59uT5__oADJLWPXEv5mbVo7wyMzHBIDYGACCKrZlp3WLGZyz_aFJCdD3sgv02YSgYPxIS1nOdsJaGvbTPTr5H/s1700-nu-rw-lo-l85-e365/1000132574.png",
+          "publishedAt": "2026-12-25T22:10:00Z",
+          "description": "Police identified 5,760 suspects and seized about $142 million in assets in an INTERPOL-led cyber fraud operation across 48 jurisdictions."
+        },
+        {
+          "id": "https://www.channelnewsasia.com/luxury/people/stefan-lim-ceo-casa-holdings-singapore-6731146",
+          "title": "Stefan Lim’s plans for Singapore’s Casa Holdings",
+          "url": "https://www.channelnewsasia.com/luxury/people/stefan-lim-ceo-casa-holdings-singapore-6731146",
+          "source": "CNA",
+          "image": "https://dam.mediacorp.sg/image/upload/s--BKTHvBpe--/c_crop,h_900,w_1600,x_0,y_83/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/22/stefan-lim-ceo-casa-holdings-singapore.jpg?itok=BnM_ilHm",
+          "publishedAt": "2026-12-25T22:09:08Z",
+          "description": "Second-generation CEO Stefan Lim is rethinking the group’s 50-year-old home appliance business as he looks to reach Singapore homeowners directly.",
+          "place": {
+            "id": "city:singapore-singapore",
+            "name": "Singapore",
+            "kind": "city",
+            "country": "Singapore",
+            "lat": 1.295,
+            "lon": 103.854
+          }
+        },
+        {
+          "id": "https://www.fool.com/investing/2026/12/25/prediction-this-will-be-the-top-performing-magnificent-seven-stock-in-2027-hint-its-not-nvidia/",
+          "title": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
+          "url": "https://www.fool.com/investing/2026/12/25/prediction-this-will-be-the-top-performing-magnificent-seven-stock-in-2027-hint-its-not-nvidia/",
+          "source": "The Motley Fool",
+          "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F3ffc8014c49beb6262daed823785fc54b75639e7-1290x860.jpg&w=1200&op=resize",
+          "publishedAt": "2026-12-25T22:05:01Z",
+          "description": "At 18.7 times projected earnings, this stock trades at a discount to its five-year average."
+        },
+        {
+          "id": "https://oilprice.com/Alternative-Energy/Wind-Power/Worlds-Largest-Wind-Farm-Begins-Operations-in-North-Sea.html",
+          "title": "World’s Largest Wind Farm Begins Operations in North Sea",
+          "url": "https://oilprice.com/Alternative-Energy/Wind-Power/Worlds-Largest-Wind-Farm-Begins-Operations-in-North-Sea.html",
+          "source": "Crude Oil Prices Today | OilPrice.com",
+          "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-24_mfg12bwl5g.jpg",
+          "publishedAt": "2026-12-25T22:00:00Z",
+          "description": "Hornsea 3 will be capable of generating 2.9GW of renewable power, enough to supply more than 3.3 million UK homes",
+          "place": {
+            "id": "country:united-kingdom",
+            "name": "United Kingdom",
+            "kind": "country",
+            "country": "",
+            "lat": 54.403,
+            "lon": -2.116
+          }
+        },
+        {
+          "id": "https://au.lifestyle.yahoo.com/aussie-caravan-park-warning-to-lock-in-christmas-2027-campsites-from-today-to-avoid-8000-nightmare-220000705.html",
+          "title": "Aussie caravan park warning to lock in Christmas 2027 campsites from today to avoid $8,000 nightmare",
+          "url": "https://au.lifestyle.yahoo.com/aussie-caravan-park-warning-to-lock-in-christmas-2027-campsites-from-today-to-avoid-8000-nightmare-220000705.html",
+          "source": "Yahoo Lifestyle Australia",
+          "image": "https://s.yimg.com/lo/mysterio/api/848c0e7a0a70ddd2de194289f76113e7ed80e2f8084e6a9ea28783cb1dd4be97/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fcaravan-parks-1_0818.png",
+          "publishedAt": "2026-12-25T22:00:00Z",
+          "description": "One Aussie was left frustrated and disappointed after being caught out by the trend this year.",
+          "place": {
+            "id": "country:australia",
+            "name": "Australia",
+            "kind": "country",
+            "country": "",
+            "lat": -24.13,
+            "lon": 134.05
+          }
+        },
+        {
+          "id": "https://thenightly.com.au/australia/australians-are-planning-to-sell-unwanted-christmas-gifts-to-ease-the-january-budget-pressure-c-23339281",
+          "title": "Australians are planning to sell unwanted Christmas gifts to ease the January budget pressure",
+          "url": "https://thenightly.com.au/australia/australians-are-planning-to-sell-unwanted-christmas-gifts-to-ease-the-january-budget-pressure-c-23339281",
+          "source": "The Nightly",
+          "image": "https://images.thenightly.com.au/publication/C-23339281/e39ffb66269b66e0423c302332c8b174f65f02c0-16x9-x0y192w2048h1152.webp?imwidth=1200",
+          "publishedAt": "2026-12-25T22:00:00Z",
+          "description": "If Christmas Day left you with undesired items, you aren’t alone in considering selling them on for cash.",
+          "place": {
+            "id": "country:australia",
+            "name": "Australia",
+            "kind": "country",
+            "country": "",
+            "lat": -24.13,
+            "lon": 134.05
+          }
+        }
+      ],
+      "fetchedAt": 1798281790626
+    },
+    "scihealth": {
+      "stories": [
+        {
+          "id": "https://www.futura-sciences.com/en/geologists-studying-rocks-buried-off-the-coast-of-eastern-england-have-traced-them-to-a-volcano-more-than-450-million-years-old-debris-from-one-of-its-eruptions-points-to-a-possible-supervolcano_905002/",
+          "title": "Geologists studying rocks buried off the coast of eastern England have traced them to a volcano more than 450 million years old. Debris from one of its eruptions points to a possible supervolcano",
+          "url": "https://www.futura-sciences.com/en/geologists-studying-rocks-buried-off-the-coast-of-eastern-england-have-traced-them-to-a-volcano-more-than-450-million-years-old-debris-from-one-of-its-eruptions-points-to-a-possible-supervolcano_905002/",
+          "source": "Futura, le média qui explore le monde",
+          "image": "https://www.futura-sciences.com/en/wp-content/uploads/2026/12/supervolcan-angleterre.webp",
+          "publishedAt": "2026-12-25T22:41:46Z",
+          "description": "When volcanoes bear little resemblance to the familiar image of a towering mountain with a wide, lava-filled crater, identifying them can be surprisingly challenging. A study published in the Geological Society of America Bulletin in April 2026 revealed evidence of a gigantic volcanic system more than 450 million years old,...",
+          "place": {
+            "id": "region:england",
+            "name": "England",
+            "kind": "region",
+            "country": "United Kingdom",
+            "lat": 52.4,
+            "lon": -1.5
+          }
+        },
+        {
+          "id": "https://meridiansource.ca/2026/12/25/sask-dupixent-coverage-expected-to-reach-200-patients/",
+          "title": "Sask. Dupixent coverage expected to reach 200 patients",
+          "url": "https://meridiansource.ca/2026/12/25/sask-dupixent-coverage-expected-to-reach-200-patients/",
+          "source": "Meridian Source",
+          "image": "https://meridiansource.ca/wp-content/uploads/2026/12/a5797cdd71bd4ab7899beadc41ff07a6.webp",
+          "publishedAt": "2026-12-25T22:31:55Z",
+          "description": "The Saskatchewan government says Dupixent (dupilumab) is now covered for residents with four inflammatory conditions. About 200 patients are expected to benefit."
+        },
+        {
+          "id": "https://www.scienceabc.com/nature/universe/could-we-ever-leave-the-milky-way-galactic-escape-velocity",
+          "title": "Could We Ever Leave The Milky Way? Why Our Fastest Probes Fall Short",
+          "url": "https://www.scienceabc.com/nature/universe/could-we-ever-leave-the-milky-way-galactic-escape-velocity",
+          "source": "ScienceABC",
+          "image": "https://uploads.scienceabc.com/2026/12/leave-milky-way-featured-parker-solar-probe-sun.jpg",
+          "publishedAt": "2026-12-25T22:41:41Z",
+          "description": "Leaving the Milky Way takes about 530 km/s. Voyager 1 manages 17, Parker's 192 does not count, and the Sun quietly covers 230. Here is the gap we cannot close yet."
+        },
+        {
+          "id": "https://www.emjreviews.com/innovations/news/itch-receptor-emerges-as-potential-melanoma-drug-target/",
+          "title": "Itch Receptor as Potential Melanoma Target",
+          "url": "https://www.emjreviews.com/innovations/news/itch-receptor-emerges-as-potential-melanoma-drug-target/",
+          "source": "EMJ",
+          "image": "https://www.emjreviews.com/wp-content/uploads/2026/12/10am-Innov-4.jpg",
+          "publishedAt": "2026-12-25T22:24:59Z",
+          "description": "Researchers identify an itch receptor as a melanoma driver and potential therapeutic target in preclinical models. Read more."
+        },
+        {
+          "id": "https://www.npr.org/2026/12/25/nx-s1-6082852/burrowing-carnivorous-worms-exist-right-here-on-earth",
+          "title": "Burrowing carnivorous worms exist right here on Earth",
+          "url": "https://www.npr.org/2026/12/25/nx-s1-6082852/burrowing-carnivorous-worms-exist-right-here-on-earth",
+          "source": "NPR",
+          "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+          "publishedAt": "2026-12-25T22:19:46Z",
+          "description": "Worms called Priapulids can be found in the mud along the Fjords of Sweden. They look a little like earthworms except for an organ which they can push in and out of their bodies.",
+          "place": {
+            "id": "country:sweden",
+            "name": "Sweden",
+            "kind": "country",
+            "country": "",
+            "lat": 65.859,
+            "lon": 19.017
+          }
+        },
+        {
+          "id": "https://www.diabetesincontrol.com/celiac-disease-screening-type-1-diabetes/",
+          "title": "Celiac Disease Screening in Type 1 Diabetes: When to Test",
+          "url": "https://www.diabetesincontrol.com/celiac-disease-screening-type-1-diabetes/",
+          "source": "Diabetes In Control",
+          "image": "https://www.diabetesincontrol.com/wp-content/uploads/2026/12/celiac-disease-screening-type-1-diabetes.png",
+          "publishedAt": "2026-12-25T20:41:16Z",
+          "description": "Celiac disease can develop without digestive symptoms. Learn when to screen people with type 1 diabetes and which less obvious warning signs deserve attention."
+        },
+        {
+          "id": "https://www.futura-sciences.com/en/in-a-2017-japanese-study-cats-remembered-where-their-food-bowls-were-after-a-15-minute-break-researchers-put-a-cats-long-term-memory-at-about-three-years_904996/",
+          "title": "In a 2017 Japanese study, cats remembered where their food bowls were after a 15",
+          "url": "https://www.futura-sciences.com/en/in-a-2017-japanese-study-cats-remembered-where-their-food-bowls-were-after-a-15-minute-break-researchers-put-a-cats-long-term-memory-at-about-three-years_904996/",
+          "source": "Futura, le média qui explore le monde",
+          "image": "https://www.futura-sciences.com/en/wp-content/uploads/2026/12/chat-memoire-souvenirs.webp",
+          "publishedAt": "2026-12-25T21:37:15Z",
+          "description": "Cats, our often enigmatic companions, possess memory capabilities far more complex than previously thought. Their selective and efficient memory plays a fundamental role in their survival and social interactions. Let’s explore the different aspects of feline memory, from how long it lasts to how it works and what cats are...",
+          "place": {
+            "id": "country:japan",
+            "name": "Japan",
+            "kind": "country",
+            "country": "",
+            "lat": 36.143,
+            "lon": 138.442
+          }
+        },
+        {
+          "id": "https://oncodaily.com/science/eric-topol-colon-cancer-660369",
+          "title": "Eric Topol: New Approach Could Detect Colorectal Cancer at the Precancerous Stage",
+          "url": "https://oncodaily.com/science/eric-topol-colon-cancer-660369",
+          "source": "Oncodaily",
+          "image": "https://oncodaily.com/pub/uploads/2026/03/1751810752927-1.webp",
+          "publishedAt": "2026-12-25T20:09:38Z",
+          "description": "Eric Topol: New Approach Could Detect Colorectal Cancer at the Precancerous Stage / Beatriz Carvalho, cancer, Cancer Prevention, cancer treatment, Christopher"
+        },
+        {
+          "id": "https://www.canberratimes.com.au/story/9414113/australian-astronomers-lead-elusive-dark-galaxy-quest/",
+          "title": "Australian astronomers lead elusive dark galaxy quest",
+          "url": "https://www.canberratimes.com.au/story/9414113/australian-astronomers-lead-elusive-dark-galaxy-quest/",
+          "source": "The Canberra Times",
+          "image": "https://www.canberratimes.com.au/images/transform/v1/crop/frm/silverstone-feed-data/813872d0-e5e6-4aeb-9969-101b22927fe8.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "publishedAt": "2026-12-25T21:07:08Z",
+          "description": "Australian astronomers might have discovered the first confirmed example of a so-called dark galaxy, with almost no stars.",
+          "place": {
+            "id": "country:australia",
+            "name": "Australia",
+            "kind": "country",
+            "country": "",
+            "lat": -24.13,
+            "lon": 134.05
+          }
+        },
+        {
+          "id": "https://www.stvincenttimes.com/perijove-c-19-variant-spreads-to-30-countries/",
+          "title": "Perijove C-19 variant spreads to 30 countries",
+          "url": "https://www.stvincenttimes.com/perijove-c-19-variant-spreads-to-30-countries/",
+          "source": "St Vincent Times",
+          "image": "https://www.stvincenttimes.com/wp-content/uploads/2026/11/COVID.jpeg",
+          "publishedAt": "2026-12-25T20:00:36Z",
+          "description": "A new COVID-19 variant, PJ.2.1, nicknamed Perijove, is gaining ground across the United States and parts of Europe. Dete",
+          "place": {
+            "id": "country:united-states",
+            "name": "United States",
+            "kind": "country",
+            "country": "",
+            "lat": 39.538,
+            "lon": -97.483
+          }
+        }
+      ],
+      "fetchedAt": 1798281795734
+    },
+    "technology": {
+      "stories": [
+        {
+          "id": "https://www.futura-sciences.com/en/geologists-studying-rocks-buried-off-the-coast-of-eastern-england-have-traced-them-to-a-volcano-more-than-450-million-years-old-debris-from-one-of-its-eruptions-points-to-a-possible-supervolcano_905002/",
+          "title": "Geologists studying rocks buried off the coast of eastern England have traced them to a volcano more than 450 million years old. Debris from one of its eruptions points to a possible supervolcano",
+          "url": "https://www.futura-sciences.com/en/geologists-studying-rocks-buried-off-the-coast-of-eastern-england-have-traced-them-to-a-volcano-more-than-450-million-years-old-debris-from-one-of-its-eruptions-points-to-a-possible-supervolcano_905002/",
+          "source": "Futura, le média qui explore le monde",
+          "image": "https://www.futura-sciences.com/en/wp-content/uploads/2026/12/supervolcan-angleterre.webp",
+          "publishedAt": "2026-12-25T22:41:46Z",
+          "description": "When volcanoes bear little resemblance to the familiar image of a towering mountain with a wide, lava-filled crater, identifying them can be surprisingly challenging. A study published in the Geological Society of America Bulletin in April 2026 revealed evidence of a gigantic volcanic system more than 450 million years old,...",
+          "place": {
+            "id": "region:england",
+            "name": "England",
+            "kind": "region",
+            "country": "United Kingdom",
+            "lat": 52.4,
+            "lon": -1.5
+          }
+        },
+        {
+          "id": "https://www.arageek.com/en/whatsapp-begins-adding-post-quantum-protection-to-chats-on-android-ios-and-the-web",
+          "title": "quantum protection to chats on Android, iOS and the web",
+          "url": "https://www.arageek.com/en/whatsapp-begins-adding-post-quantum-protection-to-chats-on-android-ios-and-the-web",
+          "source": "Arageek",
+          "image": "https://cdn.arageek.com/en-magazine/arageek-en-2026-12-26-0005-whatsapp-post-quantum.jpg",
+          "publishedAt": "2026-12-25T22:39:16Z",
+          "description": "WhatsApp is gradually adding post-quantum encryption to chats, a hybrid layer designed to keep messages safe from future quantum computers."
+        },
+        {
+          "id": "https://www.techpowerup.com/356122/tcl-to-show-its-first-sqd-mini-led-monitor-in-january",
+          "title": "TCL to Show Its First SQD-Mini LED Monitor in January",
+          "url": "https://www.techpowerup.com/356122/tcl-to-show-its-first-sqd-mini-led-monitor-in-january",
+          "source": "TechPowerUp",
+          "image": "https://www.techpowerup.com/img/7UJXZI0SdqrL8cPT.jpg",
+          "publishedAt": "2026-12-25T22:33:14Z",
+          "description": "TCL's CES 2027 lineup includes what it calls the world's first SQD-Mini LED monitor, though the announcement is scarce on details. We don't know the model name, size, resolution, refresh rate, or price yet, but the wait shouldn't be long since CES is just around the corner. SQD-Mini LED is the..."
+        },
+        {
+          "id": "https://247wallst.com/investing/2026/12/25/stanley-druckenmiller-bought-6-billion-of-tech-stocks-in-march-2000-and-lost-3-billion-in-6-weeks-in-2026-he-sold-out-of-amd-and-alphabet-before-ai-stocks-fell-and-says-im-not-playing/",
+          "title": "Stanley Druckenmiller Bought $6 Billion of Tech Stocks in March 2000 and Lost $3 Billion in 6 Weeks. In 2026, He Sold Out of AMD and Alphabet Before AI Stocks Fell and Says ‘I’m Not Playing’",
+          "url": "https://247wallst.com/investing/2026/12/25/stanley-druckenmiller-bought-6-billion-of-tech-stocks-in-march-2000-and-lost-3-billion-in-6-weeks-in-2026-he-sold-out-of-amd-and-alphabet-before-ai-stocks-fell-and-says-im-not-playing/",
+          "source": "24/7 Wall St.",
+          "image": "https://247wallst.com/wp-content/uploads/2021/07/imageForEntry11-B5Z.jpg",
+          "publishedAt": "2026-12-25T22:23:00Z",
+          "description": "Stanley Druckenmiller sold every tech stock in January 2000, bought $6 billion back in March and lost $3 billion in six weeks. In 2026 he sold AMD and Alphabet before AI stocks fell and says he isn't playing."
+        },
+        {
+          "id": "https://appdevelopermagazine.com/batch-processing-ai-gateway/",
+          "title": "Batch Processing AI Gateway",
+          "url": "https://appdevelopermagazine.com/batch-processing-ai-gateway/",
+          "source": "App Developer Magazine",
+          "image": "https://news-cdn.moonbeam.co/stargate/?w=1200&q=72&p=/batch-processing-ai-gateway-vercel-photo_vqfq3kg6.jpg",
+          "publishedAt": "2026-12-25T22:00:45Z",
+          "description": "Batch Processing is now in beta on Vercel AI Gateway, adding asynchronous text generation for evaluations, classification and bulk extraction at discounted provider batch rates, with zero payload storage on Vercel."
+        },
+        {
+          "id": "https://www.androidpolice.com/pdf-edit-merge-paperknife-open-source-app/",
+          "title": "I stopped using online PDF websites thanks to this free and offline open source alternative",
+          "url": "https://www.androidpolice.com/pdf-edit-merge-paperknife-open-source-app/",
+          "source": "Android Police",
+          "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/pxl_20261218_061957074-portrait.jpg?w=1600&h=900&fit=crop",
+          "publishedAt": "2026-12-25T22:00:10Z",
+          "description": "Working with PDFs is no longer frustating"
+        },
+        {
+          "id": "https://finance.biggo.com/news/1b1893d4-6b39-4364-9a99-bf7298334f16",
+          "title": "Google Opens Free Cloud Execution for Its Development Platform Antigravity, Positioned as Migration Target Ahead of Jules Shutdown",
+          "url": "https://finance.biggo.com/news/1b1893d4-6b39-4364-9a99-bf7298334f16",
+          "source": "BigGo Finance",
+          "image": "https://img.biggo.com/_fU1mXRSBIA2ShH5bsQiXrfUeJzinlAcy8qAnBWOIkI/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzFiMTg5M2Q0LTZiMzktNDM2NC05YTk5LWJmNzI5ODMzNGYxNl8xNzk4MjM2MDM3X2RlZmF1bHQuanBn.jpg",
+          "publishedAt": "2026-12-25T21:55:00Z",
+          "description": "Google's development platform Antigravity has opened its \"remote agents\" feature—which runs AI agents in the cloud—to free-plan users, Google AI Plus…"
+        },
+        {
+          "id": "https://digg.com/ai/y32bs4mr",
+          "title": "Signal’s president wants AI agents to keep their hands off your chats",
+          "url": "https://digg.com/ai/y32bs4mr",
+          "source": "Digg",
+          "image": "https://digg.com/ai/y32bs4mr/opengraph-image?d05e320490a96d63",
+          "publishedAt": "2026-12-25T21:39:14Z",
+          "description": "Meredith Whittaker warns OS-level AI agents could undermine private messaging and wants an enforceable opt-out for apps."
+        },
+        {
+          "id": "https://digg.com/ai/ja9qskex",
+          "title": "Neushade’s creator claims 60fps with tiny neural networks on shading duty",
+          "url": "https://digg.com/ai/ja9qskex",
+          "source": "Digg",
+          "image": "https://digg.com/ai/ja9qskex/opengraph-image?d05e320490a96d63",
+          "publishedAt": "2026-12-25T21:39:13Z",
+          "description": "FrostPunchDev reports 60fps on an RTX 4070, with refraction and path-traced reflections, but leaves benchmark settings unspecified."
+        },
+        {
+          "id": "https://aiweekly.co/alerts/google-ships-gemini-helium-for-cyber-matches-neon-at-half-cost",
+          "title": "Google Ships Gemini Helium for Cyber, Matches Neon at Half Cost",
+          "url": "https://aiweekly.co/alerts/google-ships-gemini-helium-for-cyber-matches-neon-at-half-cost",
+          "source": "AI Weekly",
+          "image": "https://aiweekly.co/sites/default/files/og-cards/alert-29336-baebc50ab0.png",
+          "publishedAt": "2026-12-25T21:28:25Z",
+          "description": "Google has released Gemini Helium for cyber, a defensive-security variant aimed at vulnerability hunting and patch drafting, and the company says it…"
+        },
+        {
+          "id": "https://www.arageek.com/en/galaxy-s27-may-record-4k-underwater-video-as-ocean-mode-gains-a-video-engine",
+          "title": "Galaxy S27 may record 4K underwater video as Ocean Mode gains a video engine",
+          "url": "https://www.arageek.com/en/galaxy-s27-may-record-4k-underwater-video-as-ocean-mode-gains-a-video-engine",
+          "source": "Arageek",
+          "image": "https://cdn.arageek.com/en-magazine/arageek-en-2026-12-25-2202-galaxy-s27-ocean-mode.jpg",
+          "publishedAt": "2026-12-25T21:19:02Z",
+          "description": "Code in a new Expert RAW build points to 4K underwater video at up to 60 fps in Ocean Mode, apparently reserved for Samsung's Galaxy S27 series."
+        },
+        {
+          "id": "https://finance.yahoo.com/media-advertising/articles/otome-games-market-size-reach-211700157.html",
+          "title": "Otome Games Market Size to Reach USD 48.36 Billion by 2033 at a 13.40% CAGR, Driven by Growing Female Gaming Audiences and Smartphone Adoption - Verified Market Research®",
+          "url": "https://finance.yahoo.com/media-advertising/articles/otome-games-market-size-reach-211700157.html",
+          "source": "Yahoo Finance",
+          "image": "https://s.yimg.com/lo/mysterio/api/8304f85dcc004bfdf35a6d7cfac002e1af53ccc384200e4a5dd65fec2c93dc4c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2Fe88151304c1e3170c50c2d95a79964f2.png_up.jpg",
+          "publishedAt": "2026-12-25T21:17:00Z",
+          "description": "The Global Otome Games Market is expanding as gaming gains popularity among women and smartphone usage rises. Mobile games, visual novels and other forms of interactive digital entertainment are setting the direction of demand. Developers and publishers are using personalization, voice acting, 3D visualization and international localization to deepen engagement and open new revenue streams. Verified Market Research® expects the market to advance from USD 17.83 Billion in 2025 to nearly USD 48.36"
+        },
+        {
+          "id": "https://en.gamegpu.com/news/zhelezo/yubilejnyj-gejmpad-xbox-x25-stal-odnim-iz-glavnykh-rozhdestvenskikh-podarkov-sredi-igrokov",
+          "title": "The Xbox X25 Anniversary Controller has become one of the top Christmas gifts among gamers.",
+          "url": "https://en.gamegpu.com/news/zhelezo/yubilejnyj-gejmpad-xbox-x25-stal-odnim-iz-glavnykh-rozhdestvenskikh-podarkov-sredi-igrokov",
+          "source": "GameGPU",
+          "image": "https://gamegpu.com/images/1_2026/NEWS/Q4/Dec/24/yubilejnyj-gejmpad-xbox-x25_dc8db_1_gpu.webp",
+          "publishedAt": "2026-12-25T21:08:36Z",
+          "description": "An Xbox Series X owner showed off a commemorative X25 controller in a translucent green case with colored buttons based on the Model 1914."
+        },
+        {
+          "id": "https://noisypixel.net/kyoto-xanadu-western-release-2027-falcom-three-unannounced-ports/",
+          "title": "Kyoto Xanadu Western Release Set For 2027 On PS5, Switch, Switch 2, And PC; Falcom Lists Three Unannounced Ports",
+          "url": "https://noisypixel.net/kyoto-xanadu-western-release-2027-falcom-three-unannounced-ports/",
+          "source": "Noisy Pixel",
+          "image": "https://noisypixel.net/wp-content/uploads/2026/12/kyoto-xanadu.jpg",
+          "publishedAt": "2026-12-25T21:00:46Z",
+          "description": "Falcom's latest Business Plan and Growth Report lists Kyoto Xanadu's Western release for 2027 on PlayStation 5, Nintendo Switch, Nintendo Switch 2, and Steam, with English, French, Spanish, and Portuguese localizations. Three unannounced game ports are also planned for 2027.",
+          "place": {
+            "id": "city:japan-kyoto",
+            "name": "Kyoto",
+            "kind": "city",
+            "country": "Japan",
+            "lat": 35.032,
+            "lon": 135.748
+          }
+        },
+        {
+          "id": "https://www.gamingbible.com/news/platform/playstation/playstation-portal-cloud-streaming-games-list-559984-20261222",
+          "title": "PlayStation Portal cloud streaming games: How to check supported PS5 titles",
+          "url": "https://www.gamingbible.com/news/platform/playstation/playstation-portal-cloud-streaming-games-list-559984-20261222",
+          "source": "GAMINGbible",
+          "image": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/bltbc1876152fcd9f07/bltdf19ea0947f90141/6b2aae9ba2620e01e71e0da3/PlayStation_Portal_cloud_streaming_games.png",
+          "publishedAt": "2026-12-25T21:00:01Z",
+          "description": "The PlayStation Portal is a great bit of kit when you know how to search for its supported games"
+        },
+        {
+          "id": "https://www.macrumors.com/2026/12/25/how-to-get-free-icloud-storage/",
+          "title": "Got a New iPhone? How to Get Free Temporary iCloud Storage",
+          "url": "https://www.macrumors.com/2026/12/25/how-to-get-free-icloud-storage/",
+          "source": "MacRumors",
+          "image": "https://images.macrumors.com/t/G8ruz_kCEwFjJTa7JhV2LVg8FwQ=/2500x/article-new/2026/07/General-iCloud-App-Feature.jpg",
+          "publishedAt": "2026-12-25T21:00:00Z",
+          "description": "If you got a new iPhone or iPad for Christmas and don't have enough iCloud storage to back up your old device, Apple will give you the extra space you need for free."
+        },
+        {
+          "id": "https://www.eurekalert.org/news-releases/1157226",
+          "title": "The role of macrophages in atherosclerosis development",
+          "url": "https://www.eurekalert.org/news-releases/1157226",
+          "source": "EurekAlert!",
+          "image": "https://www.eurekalert.org/images/EurekAlert-bluebg_Twitter_601X601.png",
+          "publishedAt": "2026-12-25T20:58:16Z",
+          "description": "Atherosclerosis is a chronic inflammatory vascular disease in which macrophages play central roles in lipid uptake, foam cell formation, plaque progression, plaque instability and, under certain conditions, plaque regression. This narrative review summarizes current knowledge on macrophage biology in atherosclerosis, with emphasis on macrophage phenotypic diversity, monocyte-endothelial interactions, foam cell formation, extracellular matrix remodeling, immune-cell interactions, cytokine signaling, mitochondrial dysfunction and cellular senescence. The review also discusses emerging macrophage-targeted strategies, including modulation of inflammatory activity, macrophage polarization, cholesterol efflux and lipid homeostasis. Although these approaches provide promising mechanistic and therapeutic insights, many remain at the preclinical stage. Further studies are needed to validate macrophage subtype-specific biomarkers, clarify the interaction between mitochondrial dysfunction and senescence, and evaluate safe and effective combination strategies for clinical translation."
+        },
+        {
+          "id": "https://www.arageek.com/en/applecare-goes-subscription-only-protecting-an-iphone-pro-now-costs-about-100-more-than-in-2020",
+          "title": "only: protecting an iPhone Pro now costs about $100 more than in 2020",
+          "url": "https://www.arageek.com/en/applecare-goes-subscription-only-protecting-an-iphone-pro-now-costs-about-100-more-than-in-2020",
+          "source": "Arageek",
+          "image": "https://cdn.arageek.com/en-magazine/arageek-en-2026-12-25-2114-applecare-price.jpg",
+          "publishedAt": "2026-12-25T20:20:51Z",
+          "description": "Apple has dropped prepaid AppleCare+ plans for monthly and yearly subscriptions, and two years of cover for a Pro iPhone now costs far more than in 2020."
+        },
+        {
+          "id": "https://www.gtaboom.com/akamai-says-it-delivered-nearly-2-exabytes-of-gta-6-while-blocking-dozens-of-ddos-attacks-at-launch-f5bc",
+          "title": "Akamai Says It Delivered Nearly 2 Exabytes of GTA 6 While Blocking Dozens of DDoS Attacks at Launch",
+          "url": "https://www.gtaboom.com/akamai-says-it-delivered-nearly-2-exabytes-of-gta-6-while-blocking-dozens-of-ddos-attacks-at-launch-f5bc",
+          "source": "GTA BOOM",
+          "image": "https://media.gtaboom.com/variants/1920/media/images/84/24/akamai-says-it-delivered-nearly-2-exabytes-of-gta-6-while-blocking-dozens-of-ddos-attacks-at-launch-1.jpg",
+          "publishedAt": "2026-12-25T20:07:23Z",
+          "description": "Akamai delivered more than 1,990 petabytes of GTA 6 to consoles and blocked dozens of DDoS attacks on Rockstar at launch, the largest at 471 Gbps."
+        },
+        {
+          "id": "https://www.howtogeek.com/iphone-settings-i-changed-after-the-latest-update/",
+          "title": "5 iPhone settings I changed after the latest update",
+          "url": "https://www.howtogeek.com/iphone-settings-i-changed-after-the-latest-update/",
+          "source": "How-To Geek",
+          "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/10/iphone-18-pro-max-13.jpg?w=1600&h=900&fit=crop",
+          "publishedAt": "2026-12-25T20:00:15Z",
+          "description": "Finding smarter ways to use my iPhone."
+        }
+      ],
+      "fetchedAt": 1798281800840
     }
   }
 }
